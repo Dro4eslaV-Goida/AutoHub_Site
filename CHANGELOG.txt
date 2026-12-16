@@ -1,3 +1,10 @@
+AutoHub 1.6.1
+
+- Исправлено форматирование сводки заказа при оформлении: список товаров и строки расчёта больше не растягиваются в горизонтальные колонки.
+- Логика корзины, промокодов, скидок и оформления вынесена в отдельный assets/js/cart.js.
+- cart.js подключается перед app.js на всех страницах.
+- Исходники JavaScript, CSS и HTML переведены на табуляцию для отступов.
+
 AutoHub 1.5
 
 - Responsive layout for mobile widths 320–760 px, common tall portrait ratios (9:16 to 9:19.5), and compact landscape screens (16:9).

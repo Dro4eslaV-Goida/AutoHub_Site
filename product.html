@@ -1,148 +1,149 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#242A27">
-  <meta name="description" content="AutoHub — интернет-магазин автомобильных запчастей.">
-  <title>Карточка товара — AutoHub</title>
-  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script defer src="assets/js/app.js"></script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#242A27">
+	<meta name="description" content="AutoHub — интернет-магазин автомобильных запчастей.">
+	<title>Карточка товара — AutoHub</title>
+	<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/css/style.css">
+	<script defer src="assets/js/cart.js"></script>
+	<script defer src="assets/js/app.js"></script>
 </head>
 <body data-page="product">
-  <div id="site-header">
+	<div id="site-header">
 <div class="topline">
-  <div class="container topline__inner">
-    <p>Автозапчасти для вашего автомобиля</p>
-    <div class="topline__links">
-      <a href="how-to-order.html">Как заказать</a>
-      <a href="delivery.html">Доставка и оплата</a>
-      <a href="contacts.html">Контакты</a>
-    </div>
-  </div>
+	<div class="container topline__inner">
+		<p>Автозапчасти для вашего автомобиля</p>
+		<div class="topline__links">
+			<a href="how-to-order.html">Как заказать</a>
+			<a href="delivery.html">Доставка и оплата</a>
+			<a href="contacts.html">Контакты</a>
+		</div>
+	</div>
 </div>
 <header class="site-header">
-  <div class="header-main">
-    <div class="container header-main__inner">
-      <a class="brand" href="index.html" aria-label="AutoHub — главная">
-        <img src="assets/logo/autohub-full-logo.svg" alt="AutoHub" class="brand__logo">
-      </a>
-      <form class="search" id="site-search" role="search">
-        <span class="search__icon" aria-hidden="true">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
-        </span>
-        <input id="search-input" type="search" placeholder="Название запчасти, артикул или производитель" aria-label="Поиск по каталогу">
-        <button class="button button--primary search__button" type="submit">Найти</button>
-      </form>
-      <div class="header-actions">
-        <div id="header-auth-slot">
-          <button class="header-action" type="button" data-auth-open>
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20c.7-3.6 3.3-5.4 7.2-5.4s6.5 1.8 7.2 5.4"></path></svg>
-            <span>Войти</span>
-          </button>
-        </div>
-        <a class="header-action header-action--cart" href="cart.html">
-          <span class="cart-icon-wrap">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.5L21 8H6"></path><circle cx="9.5" cy="20" r="1"></circle><circle cx="17.5" cy="20" r="1"></circle></svg>
-            <span class="cart-count" id="cart-count">0</span>
-          </span>
-          <span>Корзина</span>
-        </a>
-      </div>
-      <button class="mobile-menu-button" id="mobile-menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
-        <span>Меню</span>
-      </button>
-    </div>
-  </div>
-  <nav class="primary-nav" id="primary-nav" aria-label="Основная навигация">
-    <div class="container primary-nav__inner">
-      <a href="catalog.html" class="nav-link">Каталог</a>
-      <a href="vehicle.html" class="nav-link">Подбор по автомобилю</a>
-      <a href="how-to-order.html" class="nav-link">Как заказать</a>
-      <a href="delivery.html" class="nav-link">Доставка и оплата</a>
-      <a href="contacts.html" class="nav-link">Контакты</a>
-    </div>
-  </nav>
+	<div class="header-main">
+		<div class="container header-main__inner">
+			<a class="brand" href="index.html" aria-label="AutoHub — главная">
+				<img src="assets/logo/autohub-full-logo.svg" alt="AutoHub" class="brand__logo">
+			</a>
+			<form class="search" id="site-search" role="search">
+				<span class="search__icon" aria-hidden="true">
+					<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+				</span>
+				<input id="search-input" type="search" placeholder="Название запчасти, артикул или производитель" aria-label="Поиск по каталогу">
+				<button class="button button--primary search__button" type="submit">Найти</button>
+			</form>
+			<div class="header-actions">
+				<div id="header-auth-slot">
+					<button class="header-action" type="button" data-auth-open>
+						<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20c.7-3.6 3.3-5.4 7.2-5.4s6.5 1.8 7.2 5.4"></path></svg>
+						<span>Войти</span>
+					</button>
+				</div>
+				<a class="header-action header-action--cart" href="cart.html">
+					<span class="cart-icon-wrap">
+						<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.5L21 8H6"></path><circle cx="9.5" cy="20" r="1"></circle><circle cx="17.5" cy="20" r="1"></circle></svg>
+						<span class="cart-count" id="cart-count">0</span>
+					</span>
+					<span>Корзина</span>
+				</a>
+			</div>
+			<button class="mobile-menu-button" id="mobile-menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+				<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+				<span>Меню</span>
+			</button>
+		</div>
+	</div>
+	<nav class="primary-nav" id="primary-nav" aria-label="Основная навигация">
+		<div class="container primary-nav__inner">
+			<a href="catalog.html" class="nav-link">Каталог</a>
+			<a href="vehicle.html" class="nav-link">Подбор по автомобилю</a>
+			<a href="how-to-order.html" class="nav-link">Как заказать</a>
+			<a href="delivery.html" class="nav-link">Доставка и оплата</a>
+			<a href="contacts.html" class="nav-link">Контакты</a>
+		</div>
+	</nav>
 </header>
-  </div>
-  <main id="page-content">
+	</div>
+	<main id="page-content">
 <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span class="breadcrumbs__sep">/</span><a href="catalog.html">Каталог</a><span class="breadcrumbs__sep">/</span><span id="product-breadcrumb-name">Карточка товара</span></nav>
 <section class="section section--tight product-page"><div class="container">
-  <div class="product-detail">
-    <div class="product-detail__gallery">
-      <div class="product-detail__main-image" id="product-main-image"><img class="product-detail__main-photo" src="assets/img/product-fallback.svg" alt="Изображение товара"></div>
-      <div class="product-detail__thumbs" id="product-thumbs"></div>
-      <span class="product-gallery-note">Фотографии товара · Демонстрационный пример</span>
-    </div>
-    <div class="product-detail__info">
-      <div class="product-detail__eyebrow"><a href="catalog.html" id="product-category-link">Категория</a><span id="product-sku">Артикул</span></div>
-      <h1 id="product-name">Название товара</h1>
-      <div class="product-detail__meta"><span>Производитель: <b id="product-brand">—</b></span><span>Код товара: <b id="product-code">—</b></span></div>
-      <p class="product-detail__description" id="product-description"></p>
-      <div class="product-spec-preview"><div class="product-spec-preview__head"><b>Основные характеристики</b><span>Кратко</span></div><div id="product-compact-specs"></div></div>
-      <div class="product-stock-line" id="product-stock"></div>
-      <div class="product-buy-panel">
-        <div class="product-buy-panel__price"><span>Цена за единицу</span><strong id="product-price">—</strong><del id="product-old-price" hidden></del></div>
-        <div class="product-buy-panel__actions"><label class="quantity-control" aria-label="Количество"><button type="button" data-qty-minus aria-label="Уменьшить количество">−</button><input type="number" id="product-qty" value="1" min="1" max="99" aria-label="Количество"><button type="button" data-qty-plus aria-label="Увеличить количество">+</button></label><button class="button button--primary" id="product-add-button" data-add-to-cart="" type="button">Добавить в корзину</button></div>
-        <div class="product-buy-panel__foot"><span>Доставка рассчитывается при оформлении</span><span>Информация о гарантии в характеристиках</span></div>
-      </div>
-    </div>
-  </div>
-  <section class="detail-tabs">
-    <div class="detail-tabs__heading"><div><span class="section-kicker">Подробная информация</span><h2>О товаре</h2></div><span class="detail-tabs__sku" id="detail-tab-sku">Артикул: —</span></div>
-    <div class="detail-tabs__nav" role="tablist"><button class="is-active" data-tab="description" role="tab" aria-selected="true">Описание</button><button data-tab="specs" role="tab" aria-selected="false">Характеристики</button><button data-tab="compatibility" role="tab" aria-selected="false">Совместимость</button></div>
-    <div class="detail-tabs__content" id="detail-tab-content"></div>
-  </section>
-  <div class="section-heading section-heading--compact product-related-heading"><div><span class="section-kicker">Подборка</span><h2>Похожие товары</h2></div><a class="text-link" href="catalog.html" id="product-related-link">Все товары категории →</a></div>
-  <div id="product-related-grid"></div>
+	<div class="product-detail">
+		<div class="product-detail__gallery">
+			<div class="product-detail__main-image" id="product-main-image"><img class="product-detail__main-photo" src="assets/img/product-fallback.svg" alt="Изображение товара"></div>
+			<div class="product-detail__thumbs" id="product-thumbs"></div>
+			<span class="product-gallery-note">Фотографии товара · Демонстрационный пример</span>
+		</div>
+		<div class="product-detail__info">
+			<div class="product-detail__eyebrow"><a href="catalog.html" id="product-category-link">Категория</a><span id="product-sku">Артикул</span></div>
+			<h1 id="product-name">Название товара</h1>
+			<div class="product-detail__meta"><span>Производитель: <b id="product-brand">—</b></span><span>Код товара: <b id="product-code">—</b></span></div>
+			<p class="product-detail__description" id="product-description"></p>
+			<div class="product-spec-preview"><div class="product-spec-preview__head"><b>Основные характеристики</b><span>Кратко</span></div><div id="product-compact-specs"></div></div>
+			<div class="product-stock-line" id="product-stock"></div>
+			<div class="product-buy-panel">
+				<div class="product-buy-panel__price"><span>Цена за единицу</span><strong id="product-price">—</strong><del id="product-old-price" hidden></del></div>
+				<div class="product-buy-panel__actions"><label class="quantity-control" aria-label="Количество"><button type="button" data-qty-minus aria-label="Уменьшить количество">−</button><input type="number" id="product-qty" value="1" min="1" max="99" aria-label="Количество"><button type="button" data-qty-plus aria-label="Увеличить количество">+</button></label><button class="button button--primary" id="product-add-button" data-add-to-cart="" type="button">Добавить в корзину</button></div>
+				<div class="product-buy-panel__foot"><span>Доставка рассчитывается при оформлении</span><span>Информация о гарантии в характеристиках</span></div>
+			</div>
+		</div>
+	</div>
+	<section class="detail-tabs">
+		<div class="detail-tabs__heading"><div><span class="section-kicker">Подробная информация</span><h2>О товаре</h2></div><span class="detail-tabs__sku" id="detail-tab-sku">Артикул: —</span></div>
+		<div class="detail-tabs__nav" role="tablist"><button class="is-active" data-tab="description" role="tab" aria-selected="true">Описание</button><button data-tab="specs" role="tab" aria-selected="false">Характеристики</button><button data-tab="compatibility" role="tab" aria-selected="false">Совместимость</button></div>
+		<div class="detail-tabs__content" id="detail-tab-content"></div>
+	</section>
+	<div class="section-heading section-heading--compact product-related-heading"><div><span class="section-kicker">Подборка</span><h2>Похожие товары</h2></div><a class="text-link" href="catalog.html" id="product-related-link">Все товары категории →</a></div>
+	<div id="product-related-grid"></div>
 </div></section>
-  </main>
-  <div id="site-footer">
+	</main>
+	<div id="site-footer">
 <footer class="footer">
-  <div class="container">
-    <div class="footer__main">
-      <div class="footer__brand">
-        <a class="brand brand--footer" href="index.html" aria-label="AutoHub — главная">
-          <img src="assets/logo/autohub-emblem.svg" alt="" class="brand__emblem">
-          <span class="brand__word">Auto<span>Hub</span></span>
-        </a>
-        <p>Интернет-магазин автомобильных запчастей. Подбор деталей по параметрам автомобиля и удобное оформление заказов.</p>
-      </div>
-      <div class="footer__column">
-        <h3>Каталог</h3>
-        <a href="catalog.html">Все товары</a>
-        <a href="catalog.html?category=brakes">Тормозная система</a>
-        <a href="catalog.html?category=filters">Фильтры</a>
-        <a href="vehicle.html">Подбор по автомобилю</a>
-      </div>
-      <div class="footer__column">
-        <h3>Покупателям</h3>
-        <a href="how-to-order.html">Как заказать</a>
-        <a href="delivery.html">Доставка и оплата</a>
-        <a href="account.html">Личный кабинет</a>
-        <a href="contacts.html">Контакты</a>
-      </div>
-      <div class="footer__column">
-        <h3>Информация</h3>
-        <a href="about.html">О магазине</a>
-        <a href="contacts.html#feedback">Обратная связь</a>
-        <a href="#privacy" data-static-info="Политика конфиденциальности">Политика конфиденциальности</a>
-        <a href="#terms" data-static-info="Пользовательское соглашение">Пользовательское соглашение</a>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <span>© 2026 AutoHub. Демонстрационный проект.</span>
-      <span>Цены, товары и условия приведены для примера.</span>
-    </div>
-  </div>
+	<div class="container">
+		<div class="footer__main">
+			<div class="footer__brand">
+				<a class="brand brand--footer" href="index.html" aria-label="AutoHub — главная">
+					<img src="assets/logo/autohub-emblem.svg" alt="" class="brand__emblem">
+					<span class="brand__word">Auto<span>Hub</span></span>
+				</a>
+				<p>Интернет-магазин автомобильных запчастей. Подбор деталей по параметрам автомобиля и удобное оформление заказов.</p>
+			</div>
+			<div class="footer__column">
+				<h3>Каталог</h3>
+				<a href="catalog.html">Все товары</a>
+				<a href="catalog.html?category=brakes">Тормозная система</a>
+				<a href="catalog.html?category=filters">Фильтры</a>
+				<a href="vehicle.html">Подбор по автомобилю</a>
+			</div>
+			<div class="footer__column">
+				<h3>Покупателям</h3>
+				<a href="how-to-order.html">Как заказать</a>
+				<a href="delivery.html">Доставка и оплата</a>
+				<a href="account.html">Личный кабинет</a>
+				<a href="contacts.html">Контакты</a>
+			</div>
+			<div class="footer__column">
+				<h3>Информация</h3>
+				<a href="about.html">О магазине</a>
+				<a href="contacts.html#feedback">Обратная связь</a>
+				<a href="#privacy" data-static-info="Политика конфиденциальности">Политика конфиденциальности</a>
+				<a href="#terms" data-static-info="Пользовательское соглашение">Пользовательское соглашение</a>
+			</div>
+		</div>
+		<div class="footer__bottom">
+			<span>© 2026 AutoHub. Демонстрационный проект.</span>
+			<span>Цены, товары и условия приведены для примера.</span>
+		</div>
+	</div>
 </footer>
-  </div>
-  <div id="modal-root"></div>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+	</div>
+	<div id="modal-root"></div>
+	<div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
