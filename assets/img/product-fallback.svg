@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#eef1e9"/>
+  <circle cx="400" cy="280" r="160" fill="#e0e6d6"/>
+  <circle cx="400" cy="280" r="112" fill="none" stroke="#72815a" stroke-width="22"/>
+  <circle cx="400" cy="280" r="36" fill="#b5d334" stroke="#242a27" stroke-width="12"/>
+  <path d="M400 168v-48M400 440v-48M288 280h-48M560 280h-48" stroke="#72815a" stroke-width="18" stroke-linecap="round"/>
+  <text x="400" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#737c76">AUTOHUB</text>
+</svg>
