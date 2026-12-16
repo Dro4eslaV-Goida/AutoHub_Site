@@ -5804,3 +5804,247 @@ button,
         flex-wrap: wrap;
     }
 }
+
+
+/* -------------------------------------------------------------------------- */
+/* Cart discounts, promo codes and Tyumen delivery calculation                 */
+/* -------------------------------------------------------------------------- */
+
+.bulk-discount-card,
+.promo-card {
+    display: flex;
+    gap: 14px;
+    padding: 18px 20px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #FFFFFF;
+}
+
+.bulk-discount-card {
+    margin-top: 16px;
+    align-items: flex-start;
+    background: #F7F9F1;
+    border-color: #E1E7D7;
+}
+
+.bulk-discount-card__icon {
+    display: grid;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border-radius: 10px;
+    background: #E8EFD2;
+    color: #53651C;
+}
+
+.bulk-discount-card b,
+.promo-card__heading b {
+    display: block;
+    color: var(--graphite);
+    font: 700 14px/1.35 var(--font-heading);
+}
+
+.bulk-discount-card p,
+.promo-card__heading p {
+    margin: 5px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.55;
+}
+
+.bulk-discount-card__active,
+.bulk-discount-card__hint {
+    display: inline-block;
+    margin-top: 8px;
+    color: #477A39;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.bulk-discount-card__hint {
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.promo-card {
+    display: grid;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.promo-card__heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.promo-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 9px;
+}
+
+.promo-form input {
+    min-width: 0;
+    width: 100%;
+    min-height: 44px;
+    padding: 0 13px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: var(--graphite);
+    font: 500 14px var(--font-body);
+    text-transform: uppercase;
+}
+
+.promo-form input:focus {
+    outline: 3px solid rgba(181, 211, 52, 0.25);
+    border-color: #A7C52D;
+}
+
+.promo-form .button {
+    min-height: 44px;
+    padding: 0 17px;
+}
+
+.promo-card__examples,
+.promo-note {
+    margin: 0;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.promo-card__examples b {
+    color: var(--graphite);
+    letter-spacing: 0.02em;
+}
+
+.promo-note--success {
+    color: #217A46;
+}
+
+.promo-note--warning {
+    color: #A15C00;
+}
+
+.cart-summary__row--discount b {
+    color: #217A46;
+}
+
+.checkout-delivery-fields {
+    display: grid;
+    gap: 13px;
+    padding-top: 3px;
+}
+
+.warehouse-preview,
+.courier-quote {
+    display: grid;
+    gap: 5px;
+    padding: 14px 16px;
+    border: 1px solid #DDE6D6;
+    border-radius: 10px;
+    background: #F7F9F4;
+}
+
+.warehouse-preview b,
+.courier-quote b {
+    color: var(--graphite);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.warehouse-preview span,
+.courier-quote span {
+    color: var(--text);
+    font-size: 12px;
+}
+
+.warehouse-preview small,
+.courier-quote small {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+.courier-quote {
+    grid-template-columns: 1.3fr 0.8fr;
+    gap: 12px 18px;
+}
+
+.courier-quote > div {
+    display: grid;
+    gap: 4px;
+    align-content: start;
+}
+
+.courier-quote__price {
+    grid-column: 1 / -1;
+    padding-top: 11px;
+    border-top: 1px solid #DDE6D6;
+}
+
+.courier-quote__price b {
+    color: #526B1C;
+    font: 800 20px var(--font-heading);
+}
+
+.order-summary__products {
+    display: grid;
+    gap: 0;
+}
+
+.order-summary__calculation {
+    margin-top: 10px;
+}
+
+.order-history-calculation {
+    display: grid;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 14px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.order-history-calculation > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.order-history-calculation > div b {
+    color: var(--graphite);
+}
+
+.order-history-calculation > div:nth-child(n + 2):not(:last-child) b {
+    color: #217A46;
+}
+
+@media (max-width: 700px) {
+    .bulk-discount-card,
+    .promo-card {
+        padding: 15px;
+    }
+
+    .promo-form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .promo-form .button {
+        width: 100%;
+    }
+
+    .courier-quote {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .courier-quote__price {
+        grid-column: auto;
+    }
+}
