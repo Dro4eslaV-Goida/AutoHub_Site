@@ -76,8 +76,10 @@
 <section class="section section--tight catalog-page">
   <div class="container">
     <div class="catalog-layout">
-      <aside class="filters-panel" aria-label="Фильтры каталога">
-        <div class="filters-panel__head"><h2>Фильтры</h2><button class="text-button" type="button" id="reset-filters">Сбросить</button></div>
+      <button class="button button--secondary filters-toggle" type="button" id="filters-toggle" aria-expanded="false" aria-controls="catalog-filters">Фильтры и сортировка</button>
+      <div class="filters-backdrop" id="filters-backdrop" hidden></div>
+      <aside class="filters-panel" id="catalog-filters" aria-label="Фильтры каталога" aria-modal="true" role="dialog">
+        <div class="filters-panel__head"><h2>Фильтры</h2><div class="filters-panel__actions"><button class="text-button" type="button" id="reset-filters">Сбросить</button><button class="filters-close" type="button" id="filters-close" aria-label="Закрыть фильтры">×</button></div></div>
         <div class="filter-group"><h3>Категория</h3><div class="filter-options">
           <label class="filter-check"><input type="checkbox" data-filter-category value="brakes"><span>Тормозная система</span></label>
           <label class="filter-check"><input type="checkbox" data-filter-category value="engine"><span>Двигатель</span></label>

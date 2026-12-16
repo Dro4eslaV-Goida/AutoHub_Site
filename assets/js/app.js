@@ -244,11 +244,79 @@ const categories = [
     { id: 'other', name: 'Прочие детали', image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85', description: 'Дополнительные детали и аксессуары.' }
 ];
 const vehicleCatalog = {
-    Toyota: { Corolla: { years: ['2018', '2019', '2020', '2021'], mods: ['1.6 бензин', '1.8 гибрид'] }, Camry: { years: ['2019', '2020', '2021', '2022'], mods: ['2.0 бензин', '2.5 бензин'] } },
-    BMW: { '3 Series': { years: ['2017', '2018', '2019', '2020'], mods: ['320i бензин', '320d дизель'] }, '5 Series': { years: ['2018', '2019', '2020', '2021'], mods: ['520i бензин', '530d дизель'] } },
-    Kia: { Rio: { years: ['2017', '2018', '2019', '2020'], mods: ['1.4 бензин', '1.6 бензин'] }, Sportage: { years: ['2019', '2020', '2021', '2022'], mods: ['2.0 бензин', '2.0 дизель'] } },
-    LADA: { Granta: { years: ['2019', '2020', '2021', '2022'], mods: ['1.6 8-клапанная', '1.6 16-клапанная'] }, Vesta: { years: ['2019', '2020', '2021', '2022'], mods: ['1.6 бензин', '1.8 бензин'] } }
+    "Toyota": {
+        "Corolla (E120)": { years: ['2000', '2001', '2002', '2003', '2004', '2005', '2006', '2007'], mods: ["1.4 бензин", "1.6 бензин", "1.8 бензин", "2.0 дизель"] },
+        "Camry (XV40)": { years: ['2006', '2007', '2008', '2009', '2010', '2011'], mods: ["2.4 бензин", "3.5 V6 бензин", "2.0 бензин"] }
+    },
+    "BMW": {
+        "3 серия (E90)": { years: ['2005', '2006', '2007', '2008', '2009', '2010', '2011', '2012'], mods: ["318i 2.0 бензин", "320i 2.0 бензин", "320d 2.0 дизель", "325i 2.5 бензин"] },
+        "5 серия (F10)": { years: ['2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017'], mods: ["520i 2.0 бензин", "528i 2.0 бензин", "530d 3.0 дизель", "535i 3.0 бензин"] }
+    },
+    "Kia": {
+        "Rio (QB)": { years: ['2011', '2012', '2013', '2014', '2015', '2016', '2017'], mods: ["1.4 MPI бензин", "1.6 MPI бензин", "1.4 дизель"] },
+        "Sportage (QL)": { years: ['2015', '2016', '2017', '2018', '2019', '2020', '2021'], mods: ["2.0 MPI бензин", "2.0 CRDi дизель", "2.4 GDI бензин", "1.6 T-GDI бензин"] }
+    },
+    "LADA": {
+        "Granta (2190)": { years: ['2011', '2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'], mods: ["1.6 8V 87 л.с.", "1.6 8V 90 л.с.", "1.6 16V 106 л.с."] },
+        "Vesta (GFL)": { years: ['2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'], mods: ["1.6 16V 106 л.с.", "1.8 16V 122 л.с.", "1.6 EVO бензин"] }
+    },
+    "Hyundai": {
+        "Solaris (RB)": { years: ['2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017'], mods: ["1.4 MPI бензин", "1.6 MPI бензин", "1.4 CRDi дизель"] },
+        "Creta (GS)": { years: ['2016', '2017', '2018', '2019', '2020', '2021'], mods: ["1.6 MPI бензин", "2.0 MPI бензин", "1.6 CRDi дизель"] }
+    },
+    "Volkswagen": {
+        "Polo (5G)": { years: ['2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020'], mods: ["1.6 MPI 90 л.с.", "1.6 MPI 110 л.с.", "1.4 TSI бензин", "1.2 TSI бензин"] },
+        "Tiguan (5N)": { years: ['2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015', '2016'], mods: ["1.4 TSI бензин", "2.0 TSI бензин", "2.0 TDI дизель"] }
+    },
+    "Renault": {
+        "Logan (L90)": { years: ['2004', '2005', '2006', '2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015'], mods: ["1.4 бензин", "1.6 8V бензин", "1.6 16V бензин", "1.5 dCi дизель"] },
+        "Duster (HS)": { years: ['2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021'], mods: ["1.6 бензин", "2.0 бензин", "1.5 dCi дизель"] }
+    },
+    "Nissan": {
+        "Qashqai (J10)": { years: ['2006', '2007', '2008', '2009', '2010', '2011', '2012', '2013'], mods: ["1.6 бензин", "2.0 бензин", "1.5 dCi дизель", "2.0 dCi дизель"] },
+        "X-Trail (T31)": { years: ['2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014'], mods: ["2.0 бензин", "2.5 бензин", "2.0 dCi дизель"] }
+    },
+    "Mercedes-Benz": {
+        "C-класс (W204)": { years: ['2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014'], mods: ["C180 1.8 бензин", "C200 1.8 бензин", "C220 CDI дизель", "C250 1.8 бензин"] },
+        "E-класс (W212)": { years: ['2009', '2010', '2011', '2012', '2013', '2014', '2015', '2016'], mods: ["E200 2.0 бензин", "E250 2.0 бензин", "E220 CDI дизель", "E350 3.5 бензин"] }
+    },
+    "Skoda": {
+        "Octavia (A5)": { years: ['2004', '2005', '2006', '2007', '2008', '2009', '2010', '2011', '2012', '2013'], mods: ["1.6 MPI бензин", "1.8 TSI бензин", "1.4 TSI бензин", "1.9 TDI дизель"] },
+        "Rapid (NH)": { years: ['2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020'], mods: ["1.6 MPI 90 л.с.", "1.6 MPI 110 л.с.", "1.4 TSI бензин"] }
+    },
+    "Mazda": {
+        "Mazda 3 (BL)": { years: ['2009', '2010', '2011', '2012', '2013'], mods: ["1.6 бензин", "2.0 бензин", "2.2 дизель"] },
+        "CX-5 (KE)": { years: ['2011', '2012', '2013', '2014', '2015', '2016', '2017'], mods: ["2.0 SkyActiv бензин", "2.5 SkyActiv бензин", "2.2 дизель"] }
+    },
+    "Honda": {
+        "Civic (8 поколение)": { years: ['2005', '2006', '2007', '2008', '2009', '2010', '2011'], mods: ["1.4 i-VTEC бензин", "1.8 i-VTEC бензин", "2.0 Type R бензин"] },
+        "CR-V (III поколение)": { years: ['2006', '2007', '2008', '2009', '2010', '2011', '2012'], mods: ["2.0 i-VTEC бензин", "2.4 i-VTEC бензин", "2.2 i-CTDi дизель"] }
+    },
+    "Ford": {
+        "Focus (II)": { years: ['2004', '2005', '2006', '2007', '2008', '2009', '2010', '2011'], mods: ["1.6 бензин", "1.8 бензин", "2.0 бензин", "1.8 TDCi дизель"] },
+        "Kuga (II)": { years: ['2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019'], mods: ["1.6 EcoBoost бензин", "2.5 бензин", "2.0 TDCi дизель"] }
+    },
+    "Mitsubishi": {
+        "Lancer (X)": { years: ['2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017'], mods: ["1.5 бензин", "1.6 бензин", "1.8 бензин", "2.0 бензин"] },
+        "Outlander (III)": { years: ['2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021'], mods: ["2.0 бензин", "2.4 бензин", "3.0 V6 бензин"] }
+    },
+    "Audi": {
+        "A4 (B8)": { years: ['2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015'], mods: ["1.8 TFSI бензин", "2.0 TFSI бензин", "2.0 TDI дизель", "3.0 TDI дизель"] },
+        "Q5 (8R)": { years: ['2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017'], mods: ["2.0 TFSI бензин", "3.0 TFSI бензин", "2.0 TDI дизель"] }
+    }
 };
+const categoryImages = {
+    brakes: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85',
+    engine: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    filters: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    suspension: 'https://images.unsplash.com/photo-1492144534655-ae79c964a9d7?auto=format&fit=crop&w=900&q=85',
+    electrics: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85',
+    other: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85'
+};
+products.forEach(product => {
+    product.image = categoryImages[product.category] || product.image;
+});
+
 const money = value => new Intl.NumberFormat('ru-RU').format(value) + ' ₽';
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 const readStore = (key, fallback) => { try {
@@ -1018,6 +1086,21 @@ function initGlobalEvents() {
             applyPhoneMask(e.target);
     });
     document.addEventListener('click', e => {
+    if (e.target.closest('#filters-toggle')) {
+        document.body.classList.add('filters-open');
+        const backdrop = document.getElementById('filters-backdrop');
+        if (backdrop) backdrop.hidden = false;
+        document.getElementById('filters-toggle')?.setAttribute('aria-expanded', 'true');
+    }
+    if (e.target.closest('#filters-close') || e.target.closest('#filters-backdrop') || e.target.closest('#apply-filters')) {
+        document.body.classList.remove('filters-open');
+        const backdrop = document.getElementById('filters-backdrop');
+        if (backdrop) backdrop.hidden = true;
+        document.getElementById('filters-toggle')?.setAttribute('aria-expanded', 'false');
+    }
+});
+
+document.addEventListener('click', e => {
         if (e.target.closest('#mobile-menu-toggle')) {
             const nav = $('#primary-nav'), btn = $('#mobile-menu-toggle');
             const open = btn.getAttribute('aria-expanded') !== 'true';
