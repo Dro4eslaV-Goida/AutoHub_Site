@@ -33,6 +33,32 @@ function showToast(message) {
   toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 3000);
 }
 
+// Выпадающее меню каталога.
+const catalogMenuToggle = $("#catalog-menu-toggle");
+const catalogDropdown = $("#catalog-dropdown");
+function setCatalogMenuOpen(open) {
+  if (!catalogMenuToggle || !catalogDropdown) return;
+  catalogMenuToggle.setAttribute("aria-expanded", String(open));
+  catalogDropdown.hidden = !open;
+}
+
+catalogMenuToggle?.addEventListener("click", () => {
+  const isOpen = catalogMenuToggle.getAttribute("aria-expanded") === "true";
+  setCatalogMenuOpen(!isOpen);
+});
+
+catalogDropdown?.addEventListener("click", (event) => {
+  if (event.target.closest("a")) setCatalogMenuOpen(false);
+});
+
+document.addEventListener("click", (event) => {
+  if (catalogDropdown && !event.target.closest(".catalog-menu")) setCatalogMenuOpen(false);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") setCatalogMenuOpen(false);
+});
+
 // Мобильная навигация.
 const menuToggle = $("#mobile-menu-toggle");
 const primaryNav = $("#primary-nav");

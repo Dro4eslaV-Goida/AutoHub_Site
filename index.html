@@ -94,7 +94,22 @@
 
     <nav class="primary-nav" id="primary-nav" aria-label="Основная навигация">
       <div class="container primary-nav__inner">
-        <a class="nav-catalog" href="catalog.html"><svg class="icon"><use href="#icon-menu"/></svg>Каталог запчастей</a>
+        <div class="catalog-menu">
+          <button class="nav-catalog" id="catalog-menu-toggle" type="button" aria-expanded="false" aria-controls="catalog-dropdown">
+            <svg class="icon"><use href="#icon-menu"/></svg>
+            <span>Каталог запчастей</span>
+            <svg class="icon nav-catalog__chevron"><use href="#icon-chevron"/></svg>
+          </button>
+          <div class="catalog-dropdown" id="catalog-dropdown" hidden>
+            <a class="catalog-dropdown__all" href="catalog.html">Все категории и товары <svg class="icon"><use href="#icon-arrow"/></svg></a>
+            <a href="catalog.html#brakes">Тормозная система</a>
+            <a href="catalog.html#engine">Двигатель</a>
+            <a href="catalog.html#filters">Фильтры</a>
+            <a href="catalog.html#suspension">Подвеска</a>
+            <a href="catalog.html#electrics">Электрика</a>
+            <a href="catalog.html#other">Прочие детали</a>
+          </div>
+        </div>
         <div class="primary-nav__links">
           <a href="#vehicle-picker">Подбор по автомобилю</a>
           <a href="#how-it-works">Как заказать</a>
@@ -177,32 +192,32 @@
           <a class="section-link" href="catalog.html">Все категории <svg class="icon"><use href="#icon-arrow"/></svg></a>
         </div>
         <div class="category-grid">
-          <a class="category-card" href="catalog.html?category=brakes">
+          <a class="category-card" href="catalog.html#brakes">
             <span class="category-card__icon category-card__icon--lime"><svg class="icon"><use href="#icon-disc"/></svg></span>
             <span class="category-card__title">Тормозная система</span>
             <span class="category-card__arrow"><svg class="icon"><use href="#icon-arrow"/></svg></span>
           </a>
-          <a class="category-card" href="catalog.html?category=engine">
+          <a class="category-card" href="catalog.html#engine">
             <span class="category-card__icon category-card__icon--gray"><svg class="icon"><use href="#icon-engine"/></svg></span>
             <span class="category-card__title">Двигатель</span>
             <span class="category-card__arrow"><svg class="icon"><use href="#icon-arrow"/></svg></span>
           </a>
-          <a class="category-card" href="catalog.html?category=filters">
+          <a class="category-card" href="catalog.html#filters">
             <span class="category-card__icon category-card__icon--sage"><svg class="icon"><use href="#icon-filter"/></svg></span>
             <span class="category-card__title">Фильтры</span>
             <span class="category-card__arrow"><svg class="icon"><use href="#icon-arrow"/></svg></span>
           </a>
-          <a class="category-card" href="catalog.html?category=suspension">
+          <a class="category-card" href="catalog.html#suspension">
             <span class="category-card__icon category-card__icon--sand"><svg class="icon"><use href="#icon-suspension"/></svg></span>
             <span class="category-card__title">Подвеска</span>
             <span class="category-card__arrow"><svg class="icon"><use href="#icon-arrow"/></svg></span>
           </a>
-          <a class="category-card" href="catalog.html?category=electrics">
+          <a class="category-card" href="catalog.html#electrics">
             <span class="category-card__icon category-card__icon--blue"><svg class="icon"><use href="#icon-zap"/></svg></span>
             <span class="category-card__title">Электрика</span>
             <span class="category-card__arrow"><svg class="icon"><use href="#icon-arrow"/></svg></span>
           </a>
-          <a class="category-card" href="catalog.html?category=other">
+          <a class="category-card" href="catalog.html#other">
             <span class="category-card__icon category-card__icon--pink"><svg class="icon"><use href="#icon-wrench"/></svg></span>
             <span class="category-card__title">Прочие детали</span>
             <span class="category-card__arrow"><svg class="icon"><use href="#icon-arrow"/></svg></span>
@@ -340,9 +355,9 @@
         <div class="footer__column">
           <h3>Каталог</h3>
           <a href="catalog.html">Все запчасти</a>
-          <a href="catalog.html?category=brakes">Тормозная система</a>
-          <a href="catalog.html?category=engine">Двигатель</a>
-          <a href="catalog.html?category=filters">Фильтры</a>
+          <a href="catalog.html#brakes">Тормозная система</a>
+          <a href="catalog.html#engine">Двигатель</a>
+          <a href="catalog.html#filters">Фильтры</a>
         </div>
         <div class="footer__column">
           <h3>Покупателям</h3>
