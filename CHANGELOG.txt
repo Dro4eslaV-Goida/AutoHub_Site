@@ -1,0 +1,10 @@
+AutoHub 1.5
+
+- Responsive layout for mobile widths 320–760 px, common tall portrait ratios (9:16 to 9:19.5), and compact landscape screens (16:9).
+- Static page structure moved into HTML.
+- Product cards and data-driven UI remain dynamically generated.
+- Removed the catalog quick-category strip; categories remain in filters.
+- Reduced footer emblem backplate and aligned mark size with the header brand.
+- Expanded demo catalog to 35 products.
+- Added functional pagination: 12 products per page.
+- Refined mobile layout for header, hero, forms, product cards, catalog, product detail, cart, account and info pages.

@@ -13,6 +13,228 @@ const products = [
     { id: 'engine-belt-eb10', name: 'Ремень приводной Motrix EB-10', short: 'Ремень приводной', sku: 'EB-10', brand: 'Motrix', category: 'engine', price: 1780, oldPrice: null, stock: 17, label: '', image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85', description: 'Приводной ремень для планового обслуживания двигателя.', specs: [['Артикул', 'EB-10'], ['Производитель', 'Motrix'], ['Категория', 'Двигатель'], ['Тип', 'Ремень'], ['Гарантия', '6 месяцев']], fits: ['BMW 3 Series 2017–2020', 'LADA Granta 2019–2022'] },
     { id: 'wiper-wp600', name: 'Щётки стеклоочистителя ClearView WP-600', short: 'Щётки стеклоочистителя', sku: 'WP-600', brand: 'ClearView', category: 'other', price: 990, oldPrice: null, stock: 26, label: '', image: 'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85', description: 'Комплект щёток стеклоочистителя. Длина и тип крепления уточняются перед покупкой.', specs: [['Артикул', 'WP-600'], ['Производитель', 'ClearView'], ['Категория', 'Прочие детали'], ['Комплектность', '2 щётки'], ['Гарантия', '6 месяцев']], fits: ['Универсальная применимость уточняется по автомобилю'] }
 ];
+
+// Дополнительные демонстрационные позиции каталога (всего 35 товаров).
+products.push(
+  {
+    id: 'brake-fluid-bf500', name: 'Тормозная жидкость Roadline BF-500', short: 'Тормозная жидкость', sku: 'BF-500', brand: 'Roadline', category: 'brakes',
+    price: 740, oldPrice: null, stock: 25, label: '',
+    image: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85',
+    description: 'Тормозная жидкость для обслуживания гидравлической тормозной системы.',
+    specs: [['Артикул', 'BF-500'], ['Производитель', 'Roadline'], ['Категория', 'Тормозная система'], ['Объём', '500 мл']],
+    fits: ['Toyota Corolla 2018–2021', 'Kia Rio 2017–2020']
+  },
+  {
+    id: 'brake-disc-rd310', name: 'Тормозной диск Rotor RD-310', short: 'Тормозной диск', sku: 'RD-310', brand: 'Rotor', category: 'brakes',
+    price: 4190, oldPrice: 4590, stock: 9, label: 'Скидка',
+    image: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85',
+    description: 'Вентилируемый тормозной диск для передней оси.',
+    specs: [['Артикул', 'RD-310'], ['Производитель', 'Rotor'], ['Категория', 'Тормозная система'], ['Тип', 'Вентилируемый диск']],
+    fits: ['BMW 3 Series 2017–2020', 'Toyota Camry 2019–2022']
+  },
+  {
+    id: 'brake-pad-dt110', name: 'Колодки тормозные DriveTech DT-110', short: 'Тормозные колодки', sku: 'DT-110', brand: 'DriveTech', category: 'brakes',
+    price: 2850, oldPrice: null, stock: 16, label: '',
+    image: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85',
+    description: 'Комплект тормозных колодок для ежедневной эксплуатации.',
+    specs: [['Артикул', 'DT-110'], ['Производитель', 'DriveTech'], ['Категория', 'Тормозная система'], ['Комплектность', '4 шт.']],
+    fits: ['Kia Sportage 2019–2022', 'LADA Vesta 2019–2022']
+  },
+  {
+    id: 'engine-oil-mx5w40', name: 'Моторное масло Motrix 5W-40', short: 'Моторное масло', sku: 'MX-5W40', brand: 'Motrix', category: 'engine',
+    price: 3290, oldPrice: null, stock: 18, label: 'Популярное',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Моторное масло для бензиновых и дизельных двигателей, демонстрационная позиция.',
+    specs: [['Артикул', 'MX-5W40'], ['Производитель', 'Motrix'], ['Категория', 'Двигатель'], ['Вязкость', '5W-40']],
+    fits: ['BMW 3 Series 2017–2020', 'Kia Rio 2017–2020']
+  },
+  {
+    id: 'engine-belt-mt22', name: 'Ремень генератора Motrix MT-22', short: 'Ремень генератора', sku: 'MT-22', brand: 'Motrix', category: 'engine',
+    price: 1260, oldPrice: null, stock: 21, label: '',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Приводной ремень для обслуживания навесного оборудования двигателя.',
+    specs: [['Артикул', 'MT-22'], ['Производитель', 'Motrix'], ['Категория', 'Двигатель'], ['Тип', 'Ремень приводной']],
+    fits: ['Toyota Corolla 2018–2021', 'LADA Granta 2019–2022']
+  },
+  {
+    id: 'engine-mount-em80', name: 'Опора двигателя AutoLine EM-80', short: 'Опора двигателя', sku: 'EM-80', brand: 'AutoLine', category: 'engine',
+    price: 2480, oldPrice: null, stock: 7, label: '',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Опора двигателя для снижения вибраций и фиксации силового агрегата.',
+    specs: [['Артикул', 'EM-80'], ['Производитель', 'AutoLine'], ['Категория', 'Двигатель'], ['Гарантия', '12 месяцев']],
+    fits: ['Kia Sportage 2019–2022']
+  },
+  {
+    id: 'filter-cabin-cf220', name: 'Салонный фильтр AirFlow CF-220', short: 'Салонный фильтр', sku: 'CF-220', brand: 'AirFlow', category: 'filters',
+    price: 680, oldPrice: null, stock: 34, label: '',
+    image: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85',
+    description: 'Салонный фильтр для очистки воздуха, поступающего в салон автомобиля.',
+    specs: [['Артикул', 'CF-220'], ['Производитель', 'AirFlow'], ['Категория', 'Фильтры'], ['Тип', 'Салонный']],
+    fits: ['Toyota Corolla 2018–2021', 'Kia Rio 2017–2020']
+  },
+  {
+    id: 'filter-oil-op620', name: 'Масляный фильтр OilPro OP-620', short: 'Масляный фильтр', sku: 'OP-620', brand: 'OilPro', category: 'filters',
+    price: 790, oldPrice: null, stock: 29, label: '',
+    image: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85',
+    description: 'Фильтрующий элемент для регулярного технического обслуживания.',
+    specs: [['Артикул', 'OP-620'], ['Производитель', 'OilPro'], ['Категория', 'Фильтры'], ['Тип', 'Масляный']],
+    fits: ['BMW 3 Series 2017–2020', 'LADA Vesta 2019–2022']
+  },
+  {
+    id: 'filter-air-af510', name: 'Воздушный фильтр AirFlow AF-510', short: 'Воздушный фильтр', sku: 'AF-510', brand: 'AirFlow', category: 'filters',
+    price: 990, oldPrice: 1190, stock: 14, label: 'Скидка',
+    image: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85',
+    description: 'Воздушный фильтр для системы впуска двигателя.',
+    specs: [['Артикул', 'AF-510'], ['Производитель', 'AirFlow'], ['Категория', 'Фильтры'], ['Тип', 'Воздушный']],
+    fits: ['Toyota Camry 2019–2022', 'Kia Sportage 2019–2022']
+  },
+  {
+    id: 'suspension-link-sl16', name: 'Стойка стабилизатора DriveTech SL-16', short: 'Стойка стабилизатора', sku: 'SL-16', brand: 'DriveTech', category: 'suspension',
+    price: 1150, oldPrice: null, stock: 22, label: '',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Элемент подвески для соединения стабилизатора с узлом колеса.',
+    specs: [['Артикул', 'SL-16'], ['Производитель', 'DriveTech'], ['Категория', 'Подвеска'], ['Тип', 'Стойка стабилизатора']],
+    fits: ['Kia Rio 2017–2020', 'LADA Vesta 2019–2022']
+  },
+  {
+    id: 'suspension-bearing-ab90', name: 'Опорный подшипник AutoLine AB-90', short: 'Опорный подшипник', sku: 'AB-90', brand: 'AutoLine', category: 'suspension',
+    price: 1680, oldPrice: null, stock: 13, label: '',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Подшипник опоры стойки передней подвески.',
+    specs: [['Артикул', 'AB-90'], ['Производитель', 'AutoLine'], ['Категория', 'Подвеска'], ['Гарантия', '12 месяцев']],
+    fits: ['Toyota Corolla 2018–2021', 'BMW 3 Series 2017–2020']
+  },
+  {
+    id: 'suspension-spring-sp44', name: 'Пружина подвески SpringPro SP-44', short: 'Пружина подвески', sku: 'SP-44', brand: 'SpringPro', category: 'suspension',
+    price: 3120, oldPrice: null, stock: 6, label: '',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Пружина подвески для восстановления штатной высоты автомобиля.',
+    specs: [['Артикул', 'SP-44'], ['Производитель', 'SpringPro'], ['Категория', 'Подвеска'], ['Тип', 'Пружина']],
+    fits: ['Kia Sportage 2019–2022']
+  },
+  {
+    id: 'suspension-arm-ca30', name: 'Рычаг подвески AutoLine CA-30', short: 'Рычаг подвески', sku: 'CA-30', brand: 'AutoLine', category: 'suspension',
+    price: 3890, oldPrice: 4190, stock: 0, label: 'Под заказ',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Рычаг подвески в сборе с шаровой опорой, демонстрационная позиция.',
+    specs: [['Артикул', 'CA-30'], ['Производитель', 'AutoLine'], ['Категория', 'Подвеска'], ['Наличие', 'Под заказ']],
+    fits: ['Toyota Camry 2019–2022']
+  },
+  {
+    id: 'electrics-sensor-es12', name: 'Датчик ABS SensorPro ES-12', short: 'Датчик ABS', sku: 'ES-12', brand: 'SensorPro', category: 'electrics',
+    price: 1390, oldPrice: null, stock: 17, label: '',
+    image: 'https://images.unsplash.com/photo-1492144534655-ae79c964a9d7?auto=format&fit=crop&w=900&q=85',
+    description: 'Датчик скорости вращения колеса для системы ABS.',
+    specs: [['Артикул', 'ES-12'], ['Производитель', 'SensorPro'], ['Категория', 'Электрика'], ['Тип', 'Датчик ABS']],
+    fits: ['BMW 3 Series 2017–2020', 'Kia Sportage 2019–2022']
+  },
+  {
+    id: 'electrics-coil-ic70', name: 'Катушка зажигания SparkPro IC-70', short: 'Катушка зажигания', sku: 'IC-70', brand: 'SparkPro', category: 'electrics',
+    price: 2140, oldPrice: null, stock: 12, label: '',
+    image: 'https://images.unsplash.com/photo-1492144534655-ae79c964a9d7?auto=format&fit=crop&w=900&q=85',
+    description: 'Катушка зажигания для бензинового двигателя.',
+    specs: [['Артикул', 'IC-70'], ['Производитель', 'SparkPro'], ['Категория', 'Электрика'], ['Тип', 'Катушка']],
+    fits: ['Toyota Corolla 2018–2021', 'LADA Granta 2019–2022']
+  },
+  {
+    id: 'electrics-battery-bt60', name: 'Аккумулятор VoltMax BT-60', short: 'Аккумулятор', sku: 'BT-60', brand: 'VoltMax', category: 'electrics',
+    price: 8490, oldPrice: null, stock: 5, label: 'Мало осталось',
+    image: 'https://images.unsplash.com/photo-1492144534655-ae79c964a9d7?auto=format&fit=crop&w=900&q=85',
+    description: 'Автомобильный аккумулятор для легковых автомобилей.',
+    specs: [['Артикул', 'BT-60'], ['Производитель', 'VoltMax'], ['Категория', 'Электрика'], ['Ёмкость', '60 А·ч']],
+    fits: ['Toyota Corolla 2018–2021', 'Kia Rio 2017–2020']
+  },
+  {
+    id: 'electrics-alternator-alt90', name: 'Генератор VoltMax ALT-90', short: 'Генератор', sku: 'ALT-90', brand: 'VoltMax', category: 'electrics',
+    price: 12800, oldPrice: null, stock: 0, label: 'Под заказ',
+    image: 'https://images.unsplash.com/photo-1492144534655-ae79c964a9d7?auto=format&fit=crop&w=900&q=85',
+    description: 'Генератор для системы электроснабжения автомобиля.',
+    specs: [['Артикул', 'ALT-90'], ['Производитель', 'VoltMax'], ['Категория', 'Электрика'], ['Наличие', 'Под заказ']],
+    fits: ['BMW 3 Series 2017–2020']
+  },
+  {
+    id: 'other-wipers-wp700', name: 'Щётки стеклоочистителя ClearView WP-700', short: 'Щётки стеклоочистителя', sku: 'WP-700', brand: 'ClearView', category: 'other',
+    price: 1290, oldPrice: null, stock: 31, label: '',
+    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85',
+    description: 'Комплект бескаркасных щёток стеклоочистителя.',
+    specs: [['Артикул', 'WP-700'], ['Производитель', 'ClearView'], ['Категория', 'Прочие детали'], ['Комплектность', '2 шт.']],
+    fits: ['Toyota Camry 2019–2022', 'Kia Sportage 2019–2022']
+  },
+  {
+    id: 'other-bearing-wh45', name: 'Ступичный подшипник Rotor WH-45', short: 'Ступичный подшипник', sku: 'WH-45', brand: 'Rotor', category: 'other',
+    price: 2760, oldPrice: null, stock: 10, label: '',
+    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85',
+    description: 'Подшипник ступицы колеса для ремонтного обслуживания.',
+    specs: [['Артикул', 'WH-45'], ['Производитель', 'Rotor'], ['Категория', 'Прочие детали'], ['Гарантия', '12 месяцев']],
+    fits: ['Toyota Corolla 2018–2021', 'LADA Vesta 2019–2022']
+  },
+  {
+    id: 'other-washer-pump-wp12', name: 'Насос омывателя ClearView WP-12', short: 'Насос омывателя', sku: 'WP-12', brand: 'ClearView', category: 'other',
+    price: 890, oldPrice: null, stock: 20, label: '',
+    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85',
+    description: 'Электрический насос системы омывания стёкол.',
+    specs: [['Артикул', 'WP-12'], ['Производитель', 'ClearView'], ['Категория', 'Прочие детали'], ['Тип', 'Насос']],
+    fits: ['Kia Rio 2017–2020', 'LADA Granta 2019–2022']
+  },
+  {
+    id: 'other-mirror-mr22', name: 'Зеркальный элемент AutoLine MR-22', short: 'Зеркальный элемент', sku: 'MR-22', brand: 'AutoLine', category: 'other',
+    price: 1580, oldPrice: null, stock: 4, label: 'Мало осталось',
+    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85',
+    description: 'Зеркальный элемент бокового зеркала заднего вида.',
+    specs: [['Артикул', 'MR-22'], ['Производитель', 'AutoLine'], ['Категория', 'Прочие детали'], ['Тип', 'Зеркальный элемент']],
+    fits: ['BMW 3 Series 2017–2020']
+  },
+  {
+    id: 'engine-thermostat-th82', name: 'Термостат Motrix TH-82', short: 'Термостат', sku: 'TH-82', brand: 'Motrix', category: 'engine',
+    price: 1370, oldPrice: null, stock: 19, label: '',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Термостат системы охлаждения двигателя.',
+    specs: [['Артикул', 'TH-82'], ['Производитель', 'Motrix'], ['Категория', 'Двигатель'], ['Температура открытия', '82 °C']],
+    fits: ['Toyota Camry 2019–2022', 'Kia Sportage 2019–2022']
+  },
+  {
+    id: 'engine-pump-wp44', name: 'Водяной насос Motrix WP-44', short: 'Водяной насос', sku: 'WP-44', brand: 'Motrix', category: 'engine',
+    price: 3640, oldPrice: null, stock: 8, label: '',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Насос системы охлаждения для циркуляции охлаждающей жидкости.',
+    specs: [['Артикул', 'WP-44'], ['Производитель', 'Motrix'], ['Категория', 'Двигатель'], ['Тип', 'Водяной насос']],
+    fits: ['BMW 3 Series 2017–2020']
+  },
+  {
+    id: 'filters-fuel-ff18', name: 'Топливный фильтр PartCore FF-18', short: 'Топливный фильтр', sku: 'FF-18', brand: 'PartCore', category: 'filters',
+    price: 1120, oldPrice: null, stock: 22, label: '',
+    image: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85',
+    description: 'Фильтр тонкой очистки топлива.',
+    specs: [['Артикул', 'FF-18'], ['Производитель', 'PartCore'], ['Категория', 'Фильтры'], ['Тип', 'Топливный']],
+    fits: ['Toyota Corolla 2018–2021', 'LADA Vesta 2019–2022']
+  },
+  {
+    id: 'suspension-bushing-bu30', name: 'Сайлентблок AutoLine BU-30', short: 'Сайлентблок', sku: 'BU-30', brand: 'AutoLine', category: 'suspension',
+    price: 540, oldPrice: null, stock: 40, label: '',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Резинометаллический шарнир для элементов подвески.',
+    specs: [['Артикул', 'BU-30'], ['Производитель', 'AutoLine'], ['Категория', 'Подвеска'], ['Тип', 'Сайлентблок']],
+    fits: ['Kia Rio 2017–2020', 'LADA Granta 2019–2022']
+  },
+  {
+    id: 'suspension-ball-joint-bj16', name: 'Шаровая опора DriveTech BJ-16', short: 'Шаровая опора', sku: 'BJ-16', brand: 'DriveTech', category: 'suspension',
+    price: 1240, oldPrice: null, stock: 15, label: '',
+    image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85',
+    description: 'Шаровая опора для передней подвески.',
+    specs: [['Артикул', 'BJ-16'], ['Производитель', 'DriveTech'], ['Категория', 'Подвеска'], ['Тип', 'Шаровая опора']],
+    fits: ['Toyota Corolla 2018–2021', 'Toyota Camry 2019–2022']
+  },
+  {
+    id: 'electrics-lamp-h7', name: 'Лампа головного света LightWay H7', short: 'Лампа H7', sku: 'H7-55W', brand: 'LightWay', category: 'electrics',
+    price: 490, oldPrice: null, stock: 50, label: '',
+    image: 'https://images.unsplash.com/photo-1492144534655-ae79c964a9d7?auto=format&fit=crop&w=900&q=85',
+    description: 'Галогенная лампа для автомобильной оптики.',
+    specs: [['Артикул', 'H7-55W'], ['Производитель', 'LightWay'], ['Категория', 'Электрика'], ['Мощность', '55 Вт']],
+    fits: ['Toyota Corolla 2018–2021', 'Kia Rio 2017–2020']
+  },
+
+);
+
 const categories = [
     { id: 'brakes', name: 'Тормозная система', image: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85', description: 'Колодки, диски и компоненты тормозной системы.' },
     { id: 'engine', name: 'Двигатель', image: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85', description: 'Ремни, детали и комплектующие двигателя.' },
@@ -73,6 +295,61 @@ function icon(name, cls = '') {
 function image(url, alt, cls = '') {
     return `<img class="${cls}" src="${url}" alt="${escapeHTML(alt)}" loading="lazy" onerror="this.onerror=null;this.src='assets/img/product-fallback.svg'">`;
 }
+function productCard(product) {
+    const badge = product.label
+        ? `<span class="product-badge">${escapeHTML(product.label)}</span>`
+        : '';
+    const oldPrice = product.oldPrice
+        ? `<del>${money(product.oldPrice)}</del>`
+        : '';
+    const stockText = product.stock > 0 ? 'В наличии' : 'Нет в наличии';
+
+    return `
+        <article class="product-card" data-product-card data-id="${product.id}">
+            <a class="product-card__image" href="product.html?id=${product.id}">
+                ${badge}
+                ${image(product.image, product.name)}
+            </a>
+            <div class="product-card__body">
+                <span class="product-card__sku">Артикул: ${escapeHTML(product.sku)}</span>
+                <h3><a href="product.html?id=${product.id}">${escapeHTML(product.name)}</a></h3>
+                <div class="stock ${product.stock > 0 ? 'stock--yes' : 'stock--no'}">
+                    <span></span>${stockText}
+                </div>
+                <div class="product-card__bottom">
+                    <div class="product-card__price">
+                        <strong>${money(product.price)}</strong>
+                        ${oldPrice}
+                    </div>
+                    <button
+                        class="button button--small button--primary"
+                        type="button"
+                        data-add-to-cart="${product.id}"
+                        ${product.stock > 0 ? '' : 'disabled'}
+                    >
+                        ${icon('cart')}В корзину
+                    </button>
+                </div>
+            </div>
+        </article>
+    `;
+}
+
+function renderProductGrid(list, className = 'product-grid') {
+    if (!list.length) {
+        return `
+            <div class="empty-state">
+                <div class="empty-state__symbol">${icon('search')}</div>
+                <h3>Ничего не найдено</h3>
+                <p>Попробуйте изменить запрос или параметры фильтрации.</p>
+                <a class="button button--primary" href="catalog.html">Сбросить фильтры</a>
+            </div>
+        `;
+    }
+
+    return `<div class="${className}">${list.map(productCard).join('')}</div>`;
+}
+
 function showToast(message, type = 'success') {
     const toast = $('#toast');
     if (!toast)
@@ -83,211 +360,18 @@ function showToast(message, type = 'success') {
     clearTimeout(toastTimeout);
     toastTimeout = setTimeout(() => toast.classList.remove('is-visible'), 3200);
 }
-function headerTemplate() {
-    const cartQty = cart.reduce((sum, item) => sum + item.qty, 0);
-    return `
-  <div class="topline"><div class="container topline__inner"><p>Автозапчасти для вашего автомобиля</p><div class="topline__links"><a href="how-to-order.html">Как заказать</a><a href="delivery.html">Доставка и оплата</a><a href="contacts.html">Контакты</a></div></div></div>
-  <header class="site-header"><div class="header-main"><div class="container header-main__inner">
-    <a class="brand" href="index.html" aria-label="AutoHub — главная"><img src="assets/logo/autohub-full-logo.svg" alt="AutoHub" class="brand__logo"></a>
-    <form class="search" id="site-search" role="search"><span class="search__icon">${icon('search')}</span><input id="search-input" type="search" placeholder="Название запчасти, артикул или производитель" aria-label="Поиск по каталогу"><button class="button button--primary search__button" type="submit">Найти</button></form>
-    <div class="header-actions">${user ? `<a class="header-action" href="account.html">${icon('user')}<span>Кабинет</span></a>` : `<button class="header-action" type="button" data-auth-open>${icon('user')}<span>Войти</span></button>`}<a class="header-action header-action--cart" href="cart.html"><span class="cart-icon-wrap">${icon('cart')}<span class="cart-count" id="cart-count">${cartQty}</span></span><span>Корзина</span></a></div>
-    <button class="mobile-menu-button" id="mobile-menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">${icon('menu')}<span>Меню</span></button>
-  </div></div>
-  <nav class="primary-nav" id="primary-nav" aria-label="Основная навигация"><div class="container primary-nav__inner">
-    <a href="catalog.html" class="nav-link">Каталог</a><a href="vehicle.html" class="nav-link">Подбор по автомобилю</a><a href="how-to-order.html" class="nav-link">Как заказать</a><a href="delivery.html" class="nav-link">Доставка и оплата</a><a href="contacts.html" class="nav-link">Контакты</a>
-  </div></nav></header>`;
+function updateHeaderUI() {
+    const authSlot = $('#header-auth-slot');
+
+    if (authSlot) {
+        authSlot.innerHTML = user
+            ? `<a class="header-action" href="account.html">${icon('user')}<span>Кабинет</span></a>`
+            : `<button class="header-action" type="button" data-auth-open>${icon('user')}<span>Войти</span></button>`;
+    }
+
+    updateCartCounters();
 }
-function footerTemplate() {
-    return `<footer class="footer"><div class="container"><div class="footer__main">
-    <div class="footer__brand"><a class="brand brand--footer" href="index.html"><img src="assets/logo/autohub-emblem.svg" alt="" class="brand__emblem"><span class="brand__word">Auto<span>Hub</span></span></a><p>Интернет-магазин автомобильных запчастей. Подбор деталей по параметрам автомобиля и удобное оформление заказов.</p></div>
-    <div class="footer__column"><h3>Каталог</h3><a href="catalog.html">Все товары</a><a href="catalog.html?category=brakes">Тормозная система</a><a href="catalog.html?category=filters">Фильтры</a><a href="vehicle.html">Подбор по автомобилю</a></div>
-    <div class="footer__column"><h3>Покупателям</h3><a href="how-to-order.html">Как заказать</a><a href="delivery.html">Доставка и оплата</a><a href="account.html">Личный кабинет</a><a href="contacts.html">Контакты</a></div>
-    <div class="footer__column"><h3>Информация</h3><a href="about.html">О магазине</a><a href="contacts.html#feedback">Обратная связь</a><a href="#privacy" data-static-info="Политика конфиденциальности">Политика конфиденциальности</a><a href="#terms" data-static-info="Пользовательское соглашение">Пользовательское соглашение</a></div>
-  </div><div class="footer__bottom"><span>© 2026 AutoHub. Демонстрационный проект.</span><span>Цены, товары и условия приведены для примера.</span></div></div></footer>`;
-}
-function breadcrumb(items) {
-    return `<nav class="breadcrumbs" aria-label="Хлебные крошки">${items.map((item, i) => `${i ? '<span class="breadcrumbs__sep">/</span>' : ''}${item.href && i < items.length - 1 ? `<a href="${item.href}">${item.label}</a>` : `<span>${item.label}</span>`}`).join('')}</nav>`;
-}
-function productCard(product) {
-    return `<article class="product-card" data-product-card data-id="${product.id}"><a class="product-card__image" href="product.html?id=${product.id}">${product.label ? `<span class="product-badge">${escapeHTML(product.label)}</span>` : ''}${image(product.image, product.name)}</a><div class="product-card__body"><span class="product-card__sku">Артикул: ${product.sku}</span><h3><a href="product.html?id=${product.id}">${escapeHTML(product.name)}</a></h3><div class="stock ${product.stock ? 'stock--yes' : 'stock--no'}"><span></span>${product.stock ? 'В наличии' : 'Нет в наличии'}</div><div class="product-card__bottom"><div class="product-card__price"><strong>${money(product.price)}</strong>${product.oldPrice ? `<del>${money(product.oldPrice)}</del>` : ''}</div><button class="button button--small button--primary" type="button" data-add-to-cart="${product.id}" ${product.stock ? '' : 'disabled'}>${icon('cart')}В корзину</button></div></div></article>`;
-}
-function renderProductGrid(list, cls = 'product-grid') {
-    return list.length ? `<div class="${cls}">${list.map(productCard).join('')}</div>` : `<div class="empty-state"><div class="empty-state__symbol">${icon('search')}</div><h3>Ничего не найдено</h3><p>Попробуйте изменить запрос или параметры фильтрации.</p><a class="button button--primary" href="catalog.html">Сбросить фильтры</a></div>`;
-}
-function vehicleForm(prefix = 'vehicle') {
-    const stored = selectedVehicle || {};
-    return `<form class="vehicle-form" data-vehicle-form data-prefix="${prefix}">
-    <label class="field"><span>Марка автомобиля</span><select name="brand" required><option value="">Выберите марку</option>${Object.keys(vehicleCatalog).map(v => `<option ${stored.brand === v ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
-    <label class="field"><span>Модель</span><select name="model" required disabled><option value="">Сначала выберите марку</option></select></label>
-    <label class="field"><span>Год выпуска</span><select name="year" required disabled><option value="">Сначала выберите модель</option></select></label>
-    <label class="field"><span>Модификация</span><select name="modification" required disabled><option value="">Сначала выберите год</option></select></label>
-    <button class="button button--primary vehicle-form__submit" type="submit" disabled>Подобрать запчасти ${icon('arrow')}</button>
-    <p class="form-note" data-vehicle-note>Поля заполняются последовательно, с учётом предыдущего выбора.</p>
-  </form>`;
-}
-function homePage() {
-    return `<section class="hero"><div class="container hero__grid"><div class="hero__content"><span class="eyebrow"><span class="eyebrow__dot"></span> Интернет-магазин автозапчастей</span><h1>Нужная деталь.<br><span>Без лишнего поиска.</span></h1><p class="hero__description">Подбирайте запчасти по своему автомобилю или находите их по названию и артикулу. Всё необходимое — в одном месте.</p><div class="hero__features"><span>${icon('check')}Подбор по автомобилю</span><span>${icon('check')}Информация о совместимости</span></div><a class="text-link" href="catalog.html">Перейти в каталог ${icon('arrow')}</a></div><div class="hero__visual"><div class="hero__visual-photo"></div><div class="vehicle-panel"><div class="section-kicker">Быстрый подбор</div><h2>Выберите свой автомобиль</h2><p>Укажите параметры, чтобы увидеть подходящие запчасти.</p>${vehicleForm('home')}</div></div></div></section>
-  <section class="section section--categories"><div class="container"><div class="section-heading"><div><span class="section-kicker">Ассортимент</span><h2>Популярные категории</h2><p>Начните поиск с нужного раздела.</p></div><a class="text-link" href="catalog.html">Все категории ${icon('arrow')}</a></div><div class="category-grid">${categories.map(cat => `<a class="category-card" href="catalog.html?category=${cat.id}"><div class="category-card__image">${image(cat.image, cat.name)}</div><div class="category-card__content"><h3>${cat.name}</h3><span>${icon('arrow')}</span></div></a>`).join('')}</div></div></section>
-  <section class="section"><div class="container"><div class="section-heading"><div><span class="section-kicker">Выбор покупателей</span><h2>Популярные товары</h2><p>Демонстрационные позиции каталога AutoHub.</p></div><a class="text-link" href="catalog.html">Перейти в каталог ${icon('arrow')}</a></div>${renderProductGrid(products.slice(0, 4))}</div></section>
-  <section class="section section--soft"><div class="container"><div class="section-heading section-heading--center"><div><span class="section-kicker">Всё просто</span><h2>Как это работает</h2><p>Три шага от поиска детали до оформления заказа.</p></div></div><div class="steps-grid"><article class="step-card"><span class="step-card__number">01</span><h3>Найдите запчасть</h3><p>Выберите автомобиль или воспользуйтесь поиском по названию и артикулу.</p></article><article class="step-card"><span class="step-card__number">02</span><h3>Добавьте в корзину</h3><p>Проверьте информацию о товаре и добавьте подходящие детали в корзину.</p></article><article class="step-card"><span class="step-card__number">03</span><h3>Оформите заказ</h3><p>Укажите контактные данные и выберите удобный способ получения заказа.</p></article></div></div></section>
-  <section class="section"><div class="container about-teaser"><div class="about-teaser__photo">${image('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=85', 'Автомобильные комплектующие')}</div><div class="about-teaser__content"><span class="section-kicker">О магазине</span><h2>AutoHub — удобный поиск автомобильных запчастей</h2><p>Мы создаём единое пространство для поиска и подбора автомобильных деталей. Каталог, сведения о совместимости и история заказов помогают ориентироваться в покупке.</p><div class="advantage-list"><div>${icon('car')}<span><b>Подбор по автомобилю</b><small>Марка, модель, год и модификация.</small></span></div><div>${icon('shield')}<span><b>Информация о товарах</b><small>Артикулы, производители и характеристики.</small></span></div><div>${icon('refresh')}<span><b>Понятный заказ</b><small>Корзина и отслеживание статуса покупки.</small></span></div></div><a class="button button--secondary" href="about.html">Подробнее о магазине</a></div></div></section>`;
-}
-function catalogPage() {
-    const params = new URLSearchParams(location.search);
-    const selectedCategory = params.get('category') || '';
-    const categoryTiles = categories.map(cat => `
-    <a class="catalog-category-card ${selectedCategory === cat.id ? 'is-active' : ''}" href="catalog.html?category=${cat.id}">
-      <span class="catalog-category-card__image">${image(cat.image, cat.name)}</span>
-      <span class="catalog-category-card__text"><b>${escapeHTML(cat.name)}</b><small>${products.filter(p => p.category === cat.id).length} товара</small></span>
-    </a>`).join('');
-    const categoryFilters = categories.map(cat => `
-    <label class="filter-check"><input type="checkbox" data-filter-category value="${cat.id}" ${selectedCategory === cat.id ? 'checked' : ''}><span>${escapeHTML(cat.name)}</span></label>`).join('');
-    const brands = [...new Set(products.map(p => p.brand))].map(brand => `
-    <label class="filter-check"><input type="checkbox" data-filter-brand value="${escapeHTML(brand)}"><span>${escapeHTML(brand)}</span></label>`).join('');
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'Каталог' }])}
-  <section class="page-intro"><div class="container page-intro__row"><div><span class="section-kicker">Ассортимент AutoHub</span><h1>Каталог запчастей</h1><p>Находите необходимые детали по названию, артикулу или категории.</p></div><div class="page-intro__meta"><b>${products.length} демонстрационных товаров</b><span>Каталог обновляется по мере добавления позиций</span></div></div></section>
-  <section class="section section--tight catalog-page">
-    <div class="container">
-      <div class="catalog-category-section">
-        <div class="section-heading section-heading--compact"><div><span class="section-kicker">Быстрый переход</span><h2>Категории запчастей</h2></div><a class="text-link" href="#catalog-results">Все товары ${icon('arrow')}</a></div>
-        <div class="catalog-category-strip">${categoryTiles}</div>
-      </div>
-      <div class="catalog-layout">
-        <aside class="filters-panel" aria-label="Фильтры каталога">
-          <div class="filters-panel__head"><h2>Фильтры</h2><button class="text-button" type="button" id="reset-filters">Сбросить</button></div>
-          <div class="filter-group"><h3>Категория</h3><div class="filter-options">${categoryFilters}</div></div>
-          <div class="filter-group"><h3>Цена, ₽</h3><div class="filter-price__inputs"><label class="filter-mini-field"><span>От</span><input id="price-min" type="number" min="0" placeholder="500"></label><label class="filter-mini-field"><span>До</span><input id="price-max" type="number" min="0" placeholder="20 000"></label></div></div>
-          <div class="filter-group"><h3>Производитель</h3><div class="filter-options">${brands}</div></div>
-          <div class="filter-group"><h3>Наличие</h3><div class="filter-options">
-            <label class="filter-check"><input type="checkbox" id="filter-stock"><span>В наличии</span></label>
-            <label class="filter-check"><input type="checkbox" id="filter-preorder"><span>Под заказ / нет в наличии</span></label>
-          </div></div>
-          <button class="button button--primary button--block" id="apply-filters" type="button">Применить фильтры</button>
-        </aside>
-        <div class="catalog-results" id="catalog-results">
-          <div class="catalog-results__toolbar"><div><span class="section-kicker">Результаты каталога</span><h2 id="catalog-title">${selectedCategory ? escapeHTML(categories.find(c => c.id === selectedCategory)?.name || 'Каталог') : 'Все товары'}</h2><p id="catalog-count"></p></div><label class="sort-control"><span>Сортировка</span><select id="sort-products"><option value="popular">Сначала популярные</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option></select></label></div>
-          <div class="active-filters" id="active-filters"></div>
-          <div id="catalog-grid">${renderProductGrid(products, 'product-grid product-grid--catalog')}</div>
-          <nav class="pagination catalog-pagination" aria-label="Страницы каталога"><button type="button" class="is-disabled" disabled>‹</button><button type="button" class="is-active">1</button><button type="button">2</button><button type="button">3</button><button type="button">…</button><button type="button">›</button></nav>
-        </div>
-      </div>
-      <a class="catalog-vehicle-cta" href="vehicle.html"><span class="catalog-vehicle-cta__copy"><small>Не уверены, какая деталь подойдёт?</small><b>Подберите запчасти по своему автомобилю</b><span>Укажите марку, модель, год и модификацию.</span></span><span class="button button--primary">Перейти к подбору ${icon('arrow')}</span></a>
-    </div>
-  </section>`;
-}
-function productPage() {
-    const id = new URLSearchParams(location.search).get('id') || products[0].id;
-    const p = products.find(x => x.id === id) || products[0];
-    const categoryName = categories.find(c => c.id === p.category)?.name || 'Запчасти';
-    const compactSpecs = p.specs.slice(0, 4).map(row => `<div class="product-spec-preview__row"><span>${escapeHTML(row[0])}</span><b>${escapeHTML(row[1])}</b></div>`).join('');
-    const thumbs = [p.image, p.image, p.image].map((src, i) => `<button type="button" class="${i === 0 ? 'is-active' : ''}" data-gallery-thumb="${src}" aria-label="Изображение ${i + 1}">${image(src, `${p.name} — изображение ${i + 1}`)}</button>`).join('');
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'Каталог', href: 'catalog.html' }, { label: categoryName, href: `catalog.html?category=${p.category}` }, { label: p.short }])}
-  <section class="section section--tight product-page">
-    <div class="container">
-      <div class="product-detail">
-        <div class="product-detail__gallery">
-          <div class="product-detail__main-image">${image(p.image, p.name, 'product-detail__main-photo')}</div>
-          <div class="product-detail__thumbs">${thumbs}</div>
-          <span class="product-gallery-note">Фотографии товара · Демонстрационный пример</span>
-        </div>
-        <div class="product-detail__info">
-          <div class="product-detail__eyebrow"><a href="catalog.html?category=${p.category}">${escapeHTML(categoryName)}</a><span>Артикул ${escapeHTML(p.sku)}</span></div>
-          <h1>${escapeHTML(p.name)}</h1>
-          <div class="product-detail__meta"><span>Производитель: <b>${escapeHTML(p.brand)}</b></span><span>Код товара: <b>${escapeHTML(p.sku)}</b></span></div>
-          <p class="product-detail__description">${escapeHTML(p.description)}</p>
-          <div class="product-spec-preview"><div class="product-spec-preview__head"><b>Основные характеристики</b><span>Кратко</span></div>${compactSpecs}</div>
-          <div class="product-stock-line"><span class="stock ${p.stock ? 'stock--yes' : 'stock--no'}"><span></span>${p.stock ? 'В наличии' : 'Нет в наличии'}</span><span class="product-stock-line__count">${p.stock ? `Остаток: ${p.stock} шт.` : 'Можно уточнить поступление'}</span></div>
-          <div class="product-buy-panel">
-            <div class="product-buy-panel__price"><span>Цена за единицу</span><strong>${money(p.price)}</strong>${p.oldPrice ? `<del>${money(p.oldPrice)}</del>` : ''}</div>
-            <div class="product-buy-panel__actions">
-              <label class="quantity-control" aria-label="Количество"><button type="button" data-qty-minus aria-label="Уменьшить количество">−</button><input type="number" id="product-qty" value="1" min="1" max="${Math.max(1, p.stock)}" aria-label="Количество"><button type="button" data-qty-plus aria-label="Увеличить количество">+</button></label>
-              <button class="button button--primary" data-add-to-cart="${p.id}" type="button" ${p.stock ? '' : 'disabled'}>${icon('cart')}Добавить в корзину</button>
-            </div>
-            <div class="product-buy-panel__foot"><span>${icon('truck')} Доставка рассчитывается при оформлении</span><span>${icon('shield')} Информация о гарантии в характеристиках</span></div>
-          </div>
-        </div>
-      </div>
-      <section class="detail-tabs">
-        <div class="detail-tabs__heading"><div><span class="section-kicker">Подробная информация</span><h2>О товаре</h2></div><span class="detail-tabs__sku">Артикул: ${escapeHTML(p.sku)}</span></div>
-        <div class="detail-tabs__nav" role="tablist"><button class="is-active" data-tab="description" role="tab">Описание</button><button data-tab="specs" role="tab">Характеристики</button><button data-tab="compatibility" role="tab">Совместимость</button></div>
-        <div class="detail-tabs__content" id="detail-tab-content"><p>${escapeHTML(p.description)}</p></div>
-      </section>
-      <div class="section-heading section-heading--compact product-related-heading"><div><span class="section-kicker">Подборка</span><h2>Похожие товары</h2></div><a class="text-link" href="catalog.html?category=${p.category}">Все товары категории ${icon('arrow')}</a></div>
-      ${renderProductGrid(products.filter(x => x.category === p.category && x.id !== p.id).slice(0, 4))}
-    </div>
-  </section>`;
-}
-function vehiclePage() {
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'Подбор по автомобилю' }])}
-  <section class="page-intro"><div class="container"><span class="section-kicker">Точный подбор</span><h1>Подбор запчастей по автомобилю</h1><p>Укажите параметры автомобиля, чтобы найти детали, подходящие именно вашей комплектации.</p></div></section>
-  <section class="section section--tight vehicle-page-section">
-    <div class="container">
-      <div class="vehicle-page-layout">
-        <div class="vehicle-page-card">
-          <div class="vehicle-page-card__heading"><span class="vehicle-step-number">01</span><div><h2>Ваш автомобиль</h2><p>Выберите марку, модель, год выпуска и модификацию.</p></div></div>
-          ${vehicleForm('vehicle-page')}
-          <div class="saved-vehicle" id="saved-vehicle"></div>
-        </div>
-        <aside class="vehicle-page-aside">
-          <div class="vehicle-aside-photo">${image('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85', 'Автомобиль в профиль')}</div>
-          <span class="section-kicker">Точный результат</span>
-          <h2>Зачем выбирать автомобиль?</h2>
-          <p>Параметры автомобиля помогают сузить поиск и быстрее найти детали, подходящие по применимости.</p>
-          <ul class="check-list"><li>Меньше неподходящих товаров в выдаче.</li><li>Быстрый повторный подбор при следующих покупках.</li><li>Удобный переход от автомобиля к подходящим деталям.</li></ul>
-        </aside>
-      </div>
-      <div class="vehicle-results" id="vehicle-results" hidden></div>
-    </div>
-  </section>`;
-}
-function cartPage() {
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'Корзина' }])}<section class="page-intro"><div class="container"><span class="section-kicker">Покупки</span><h1>Корзина</h1><p>Проверьте выбранные товары и перейдите к оформлению заказа.</p></div></section><section class="section section--tight"><div class="container" id="cart-page-content"></div></section>`;
-}
-function checkoutPage() {
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'Корзина', href: 'cart.html' }, { label: 'Оформление заказа' }])}<section class="page-intro"><div class="container"><span class="section-kicker">Завершение покупки</span><h1>Оформление заказа</h1><p>Укажите контактные данные и параметры получения заказа.</p></div></section><section class="section section--tight"><div class="container" id="checkout-content"></div></section>`;
-}
-function accountPage() {
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'Личный кабинет' }])}<section class="page-intro"><div class="container"><span class="section-kicker">Ваш профиль</span><h1>Личный кабинет</h1><p>Личные данные и история заказов.</p></div></section><section class="section section--tight"><div class="container" id="account-content"></div></section>`;
-}
-function howPage() {
-    const steps = [
-        { n: '01', title: 'Найдите запчасть', desc: 'Откройте каталог или воспользуйтесь поиском по названию, артикулу и производителю.', img: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85', alt: 'Автомобильные детали' },
-        { n: '02', title: 'Проверьте детали', desc: 'Изучите фотографии, характеристики, производителя и информацию о совместимости.', img: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85', alt: 'Проверка автозапчасти' },
-        { n: '03', title: 'Соберите корзину', desc: 'Добавьте нужные позиции, укажите количество и проверьте общую стоимость.', img: 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=85', alt: 'Работа с комплектующими' },
-        { n: '04', title: 'Оформите заказ', desc: 'Заполните контактные данные, выберите получение и подтвердите заказ.', img: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=85', alt: 'Подготовка заказа' }
-    ];
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'Как заказать' }])}
-  <section class="page-intro"><div class="container"><span class="section-kicker">Покупка в AutoHub</span><h1>Как сделать заказ</h1><p>Весь процесс состоит из нескольких понятных шагов — от поиска детали до оформления покупки.</p></div></section>
-  <section class="section how-process-section"><div class="container">
-    <div class="how-process-intro"><div><span class="section-kicker">Путь к покупке</span><h2>Четыре шага до нужной детали</h2><p>Вы можете начать с каталога или сразу подобрать запчасти по параметрам автомобиля.</p></div><a class="button button--primary" href="catalog.html">Открыть каталог ${icon('arrow')}</a></div>
-    <div class="how-steps">${steps.map(s => `<article class="how-step-card"><div class="how-step-card__visual">${image(s.img, s.alt)}<span>${s.n}</span></div><div class="how-step-card__body"><span class="how-step-card__eyebrow">ШАГ ${s.n}</span><h2>${s.title}</h2><p>${s.desc}</p></div></article>`).join('')}</div>
-    <div class="how-help-banner"><div class="how-help-banner__copy"><span class="section-kicker">Нужна помощь с выбором?</span><h2>Начните с подбора по автомобилю</h2><p>Укажите марку, модель, год и модификацию — каталог покажет подходящие позиции.</p><a class="button button--primary" href="vehicle.html">Подобрать по авто ${icon('arrow')}</a></div><div class="how-help-banner__visual">${image('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=85', 'Автомобиль')}</div></div>
-    <div class="callout"><div>${icon('info')}</div><div><h3>Обратите внимание</h3><p>AutoHub сейчас работает в демонстрационном режиме. Цены, наличие и обработка заказов не связаны с реальными поставщиками.</p></div></div>
-  </div></section>`;
-}
-function deliveryPage() {
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'Доставка и оплата' }])}
-  <section class="page-intro"><div class="container"><span class="section-kicker">Информация покупателям</span><h1>Доставка и оплата</h1><p>Основная информация о получении заказа и способах оплаты. Конкретные условия будут указаны после подключения реальных служб.</p></div></section>
-  <section class="section delivery-page-section"><div class="container">
-    <div class="delivery-hero"><div class="delivery-hero__copy"><span class="section-kicker">Покупка без лишних шагов</span><h2>Всё важное о получении и оплате заказа</h2><p>Выберите удобный вариант получения, укажите контактные данные и проверьте заказ перед подтверждением.</p><a class="button button--primary" href="how-to-order.html">Как оформить заказ ${icon('arrow')}</a></div><div class="delivery-hero__photo">${image('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=85', 'Упакованные заказы')}</div></div>
-    <div class="delivery-methods">
-      <article class="delivery-method-card"><div class="delivery-method-card__image">${image('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1000&q=85', 'Доставка заказа')}</div><div class="delivery-method-card__body"><span class="section-kicker">Получение</span><h2>Доставка и самовывоз</h2><p>В демонстрационной версии предусмотрены два сценария получения. После подключения доставки здесь появятся реальные сроки, стоимость и география.</p><ul><li>Доступные варианты получения.</li><li>Сроки и стоимость по адресу.</li><li>Порядок отслеживания заказа.</li></ul></div></article>
-      <article class="delivery-method-card"><div class="delivery-method-card__image">${image('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=85', 'Оплата заказа')}</div><div class="delivery-method-card__body"><span class="section-kicker">Оплата</span><h2>Способы оплаты</h2><p>На этапе прототипа доступны демонстрационные варианты. Реальные способы оплаты будут добавлены после подключения платёжного сервиса.</p><ul><li>Оплата при получении.</li><li>Банковская карта — после подключения эквайринга.</li><li>Подтверждение и информация о заказе.</li></ul></div></article>
-    </div>
-    <div class="delivery-info-strip"><article><span class="delivery-info-strip__number">01</span><b>Подтверждение</b><p>После оформления заказ появится в личном кабинете.</p></article><article><span class="delivery-info-strip__number">02</span><b>Подготовка</b><p>Состав заказа и наличие можно будет проверить до отправки.</p></article><article><span class="delivery-info-strip__number">03</span><b>Получение</b><p>Способ и срок получения будут указаны в данных заказа.</p></article></div>
-    <div class="delivery-faq"><div><span class="section-kicker">Частые вопросы</span><h2>Что ещё важно знать?</h2></div><div class="delivery-faq__items"><details><summary>Когда будут известны сроки доставки?</summary><p>Сроки будут рассчитываться по адресу и выбранному способу после подключения службы доставки.</p></details><details><summary>Можно ли изменить заказ после оформления?</summary><p>В рабочей версии возможность изменения будет зависеть от статуса заказа. Пока заказ сохраняется локально в демонстрационном режиме.</p></details><details><summary>Где посмотреть статус заказа?</summary><p>После входа в аккаунт откройте раздел «История заказов».</p></details></div></div>
-  </div></section>`;
-}
-function contactsPage() {
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'Контакты' }])}<section class="page-intro"><div class="container"><span class="section-kicker">Связь с нами</span><h1>Контакты</h1><p>Здесь можно будет узнать контактную информацию и отправить обращение.</p></div></section><section class="section"><div class="container contacts-layout"><div class="contacts-info"><h2>Информация для покупателей</h2><div class="contact-line">${icon('phone')}<span><b>Телефон</b><small>+7 (000) 000-00-00 — демонстрационный номер</small></span></div><div class="contact-line">${icon('mail')}<span><b>Электронная почта</b><small>info@autohub.example — демонстрационный адрес</small></span></div><div class="contact-line">${icon('clock')}<span><b>Режим работы</b><small>Пн–Пт: 09:00–18:00</small></span></div><div class="contact-placeholder">${icon('map')}<span>Здесь может быть размещена карта или адрес пункта выдачи.</span></div></div><form class="form-card" id="feedback-form"><h2 id="feedback">Форма обратной связи</h2><p>Оставьте сообщение, и мы сможем связаться с вами после подключения серверной части.</p><label class="field"><span>Ваше имя</span><input name="name" required placeholder="Имя"></label><label class="field"><span>Электронная почта</span><input name="email" type="email" required placeholder="name@example.com"></label><label class="field"><span>Тема обращения</span><select name="topic"><option>Вопрос по товару</option><option>Вопрос по заказу</option><option>Другое</option></select></label><label class="field"><span>Сообщение</span><textarea name="message" rows="5" required placeholder="Текст обращения"></textarea></label><button class="button button--primary" type="submit">Отправить сообщение</button><small class="form-note">Демонстрационная форма: сообщение не отправляется на сервер.</small></form></div></section>`;
-}
-function aboutPage() {
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'О магазине' }])}<section class="page-intro"><div class="container"><span class="section-kicker">AutoHub</span><h1>О магазине</h1><p>Единое пространство для поиска и подбора автомобильных запчастей.</p></div></section><section class="section"><div class="container about-page"><div class="about-page__photo">${image('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=85', 'Автомобильные комплектующие')}</div><div><h2>Удобный путь к нужной детали</h2><p>AutoHub — проект интернет-магазина автомобильных запчастей. Его задача — упростить поиск деталей и сделать основные этапы покупки понятными для частных автовладельцев и специалистов по ремонту автомобилей.</p><p>В каталоге предусмотрены категории товаров, поиск по названию и артикулу, а также подбор запчастей по марке, модели, году выпуска и модификации автомобиля.</p><p>Для покупателей также проектируются корзина, оформление заказа и личный кабинет с историей покупок.</p><a class="button button--primary" href="catalog.html">Перейти в каталог</a></div></div></section>`;
-}
-function adminPage() {
-    return `${breadcrumb([{ label: 'Главная', href: 'index.html' }, { label: 'Административная панель' }])}<section class="page-intro"><div class="container"><span class="section-kicker">Служебный раздел</span><h1>Административная панель</h1><p>Демонстрационный интерфейс управления магазином.</p></div></section><section class="section section--tight"><div class="container" id="admin-content"></div></section>`;
-}
-const pageRenderers = { home: homePage, catalog: catalogPage, product: productPage, vehicle: vehiclePage, cart: cartPage, checkout: checkoutPage, account: accountPage, how: howPage, delivery: deliveryPage, contacts: contactsPage, about: aboutPage, admin: adminPage };
+
 function setModal(content, title = 'Окно AutoHub') {
     const root = $('#modal-root');
     if (!root)
@@ -443,85 +527,292 @@ function renderAdminPage() {
     }
     root.innerHTML = `<div class="admin-layout"><aside class="admin-sidebar"><h2>Управление</h2><button class="is-active" data-admin-tab="products">Товары</button><button data-admin-tab="orders">Заказы</button><button data-admin-tab="categories">Категории</button><button data-admin-tab="vehicles">Автомобили</button><button id="admin-logout" class="text-button">Выйти</button></aside><div class="admin-main" id="admin-tab-content"><div class="admin-main__head"><div><span class="section-kicker">Каталог</span><h2>Товары</h2></div><button class="button button--primary" id="admin-add-product">Добавить товар</button></div><div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Артикул</th><th>Наименование</th><th>Категория</th><th>Цена</th><th>Остаток</th></tr></thead><tbody>${products.map(p => `<tr><td>${p.sku}</td><td>${escapeHTML(p.name)}</td><td>${categories.find(c => c.id === p.category)?.name}</td><td>${money(p.price)}</td><td>${p.stock}</td></tr>`).join('')}</tbody></table></div></div></div>`;
 }
+function initStaticProductPage() {
+    const id = new URLSearchParams(location.search).get('id') || products[0].id;
+    const product = products.find(item => item.id === id) || products[0];
+    const category = categories.find(item => item.id === product.category);
+
+    $('#product-breadcrumb-name').textContent = product.short;
+    $('#product-category-link').textContent = category?.name || 'Запчасти';
+    $('#product-category-link').href = `catalog.html?category=${product.category}`;
+    $('#product-sku').textContent = `Артикул ${product.sku}`;
+    $('#product-name').textContent = product.name;
+    $('#product-brand').textContent = product.brand;
+    $('#product-code').textContent = product.sku;
+    $('#product-description').textContent = product.description;
+    $('#detail-tab-sku').textContent = `Артикул: ${product.sku}`;
+    $('#product-main-image').innerHTML = image(product.image, product.name, 'product-detail__main-photo');
+    $('#product-thumbs').innerHTML = [product.image, product.image, product.image]
+        .map((src, index) => `<button type="button" class="${index === 0 ? 'is-active' : ''}" data-gallery-thumb="${src}" aria-label="Изображение ${index + 1}">${image(src, `${product.name} — изображение ${index + 1}`)}</button>`)
+        .join('');
+    $('#product-compact-specs').innerHTML = product.specs.slice(0, 4)
+        .map(row => `<div class="product-spec-preview__row"><span>${escapeHTML(row[0])}</span><b>${escapeHTML(row[1])}</b></div>`)
+        .join('');
+
+    const stock = $('#product-stock');
+    stock.innerHTML = `<span class="stock ${product.stock ? 'stock--yes' : 'stock--no'}"><span></span>${product.stock ? 'В наличии' : 'Нет в наличии'}</span><span class="product-stock-line__count">${product.stock ? `Остаток: ${product.stock} шт.` : 'Можно уточнить поступление'}</span>`;
+    $('#product-price').textContent = money(product.price);
+    const oldPrice = $('#product-old-price');
+    oldPrice.hidden = !product.oldPrice;
+    oldPrice.textContent = product.oldPrice ? money(product.oldPrice) : '';
+
+    const quantity = $('#product-qty');
+    quantity.max = Math.max(1, product.stock);
+    quantity.value = 1;
+
+    const addButton = $('#product-add-button');
+    addButton.dataset.addToCart = product.id;
+    addButton.disabled = product.stock <= 0;
+
+    $('#product-related-link').href = `catalog.html?category=${product.category}`;
+    $('#product-related-grid').innerHTML = renderProductGrid(
+        products.filter(item => item.category === product.category && item.id !== product.id).slice(0, 4),
+        'product-grid product-grid--recommend'
+    );
+
+    initProductTabs(product);
+}
+
 function renderPage() {
     const page = document.body.dataset.page || 'home';
-    $('#site-header').innerHTML = headerTemplate();
-    $('#site-footer').innerHTML = footerTemplate();
-    $('#page-content').innerHTML = (pageRenderers[page] || homePage)();
     const currentFile = location.pathname.split('/').pop() || 'index.html';
     const navFile = currentFile === 'product.html' ? 'catalog.html' : currentFile;
-    $$('.nav-link').forEach(link => { if (link.getAttribute('href') === navFile)
-        link.classList.add('is-active'); });
-    updateCartCounters();
-    if (page === 'catalog')
+
+    updateHeaderUI();
+
+    $$('.nav-link').forEach(link => {
+        link.classList.toggle('is-active', link.getAttribute('href') === navFile);
+    });
+
+    if (page === 'home') {
+        const homeGrid = $('#home-product-grid');
+        if (homeGrid) {
+            homeGrid.innerHTML = renderProductGrid(products.slice(0, 4), 'product-grid product-grid--home');
+        }
+    }
+
+    if (page === 'catalog') {
         initCatalog();
-    if (page === 'vehicle' || page === 'home')
+    }
+
+    if (page === 'vehicle' || page === 'home') {
         initVehicleForms();
-    if (page === 'product')
-        initProductTabs();
-    if (page === 'cart')
+    }
+
+    if (page === 'product') {
+        initStaticProductPage();
+    }
+
+    if (page === 'cart') {
         renderCartPage();
-    if (page === 'checkout')
+    }
+
+    if (page === 'checkout') {
         renderCheckoutPage();
-    if (page === 'account')
+    }
+
+    if (page === 'account') {
         renderAccountPage();
-    if (page === 'admin')
+    }
+
+    if (page === 'admin') {
         renderAdminPage();
+    }
+
     initPhoneMasks(document);
 }
+
 function initCatalog() {
-    const categoryInputs = $$('[data-filter-category]'), brandInputs = $$('[data-filter-brand]'), minInput = $('#price-min'), maxInput = $('#price-max'), stockInput = $('#filter-stock'), preorderInput = $('#filter-preorder'), sortSelect = $('#sort-products');
+    const categoryInputs = $$('[data-filter-category]');
+    const brandRoot = $('#brand-filters');
+    const minInput = $('#price-min');
+    const maxInput = $('#price-max');
+    const stockInput = $('#filter-stock');
+    const preorderInput = $('#filter-preorder');
+    const sortSelect = $('#sort-products');
     const params = new URLSearchParams(location.search);
-    if (params.get('q'))
+    const pageSize = 12;
+    let currentPage = 1;
+    let filteredProducts = [...products];
+
+    if (params.get('q') && $('#search-input')) {
         $('#search-input').value = params.get('q');
-    if (params.get('category'))
-        categoryInputs.forEach(input => input.checked = input.value === params.get('category'));
-    function apply() {
-        let list = [...products];
-        const selectedCategories = categoryInputs.filter(x => x.checked).map(x => x.value);
-        const selectedBrands = brandInputs.filter(x => x.checked).map(x => x.value);
-        const min = Number(minInput?.value) || 0, max = Number(maxInput?.value) || Infinity, onlyStock = !!stockInput?.checked, onlyPreorder = !!preorderInput?.checked, q = (params.get('q') || '').toLowerCase();
-        if (selectedCategories.length)
-            list = list.filter(p => selectedCategories.includes(p.category));
-        if (selectedBrands.length)
-            list = list.filter(p => selectedBrands.includes(p.brand));
-        list = list.filter(p => p.price >= min && p.price <= max);
-        if (onlyStock && !onlyPreorder)
-            list = list.filter(p => p.stock > 0);
-        if (onlyPreorder && !onlyStock)
-            list = list.filter(p => p.stock === 0);
-        if (q)
-            list = list.filter(p => [p.name, p.sku, p.brand].join(' ').toLowerCase().includes(q));
-        if (sortSelect.value === 'price-asc')
-            list.sort((a, b) => a.price - b.price);
-        if (sortSelect.value === 'price-desc')
-            list.sort((a, b) => b.price - a.price);
-        if (sortSelect.value === 'name')
-            list.sort((a, b) => a.name.localeCompare(b.name, 'ru'));
-        const title = selectedCategories.length === 1 ? categories.find(c => c.id === selectedCategories[0])?.name : (q ? `Результаты поиска: «${params.get('q')}»` : 'Все товары');
-        $('#catalog-title').textContent = title || 'Выбранные категории';
-        $('#catalog-count').textContent = `Найдено товаров: ${list.length}`;
-        $('#catalog-grid').innerHTML = renderProductGrid(list, 'product-grid product-grid--catalog');
-        const chips = [...selectedCategories.map(id => categories.find(c => c.id === id)?.name), ...selectedBrands].filter(Boolean);
-        if (min)
-            chips.push(`от ${money(min)}`);
-        if (Number.isFinite(max))
-            chips.push(`до ${money(max)}`);
-        if (onlyStock)
-            chips.push('В наличии');
-        if (onlyPreorder)
-            chips.push('Под заказ');
-        $('#active-filters').innerHTML = chips.length ? chips.map(c => `<span class="active-filter-chip">${escapeHTML(c)}<span>×</span></span>`).join('') : '';
-        $$('.catalog-category-card').forEach(tile => tile.classList.toggle('is-active', selectedCategories.includes(new URL(tile.href).searchParams.get('category'))));
     }
-    $('#apply-filters')?.addEventListener('click', apply);
-    categoryInputs.forEach(input => input.addEventListener('change', () => { }));
-    brandInputs.forEach(input => input.addEventListener('change', () => { }));
-    [minInput, maxInput, stockInput, preorderInput].forEach(input => input?.addEventListener('change', () => { }));
-    sortSelect?.addEventListener('change', apply);
-    $('#reset-filters')?.addEventListener('click', () => { categoryInputs.forEach(x => x.checked = false); brandInputs.forEach(x => x.checked = false); minInput.value = ''; maxInput.value = ''; stockInput.checked = false; preorderInput.checked = false; params.delete('q'); params.delete('category'); history.replaceState({}, '', location.pathname); apply(); });
+
+    const brands = [...new Set(products.map(product => product.brand))].sort((a, b) => a.localeCompare(b, 'ru'));
+    brandRoot.innerHTML = brands.map(brand => `
+        <label class="filter-check">
+            <input type="checkbox" data-filter-brand value="${escapeHTML(brand)}">
+            <span>${escapeHTML(brand)}</span>
+        </label>
+    `).join('');
+
+    if (params.get('category')) {
+        categoryInputs.forEach(input => {
+            input.checked = input.value === params.get('category');
+        });
+    }
+
+    function renderPagination(totalItems) {
+        const root = $('#catalog-pagination');
+        const totalPages = Math.max(1, Math.ceil(totalItems / pageSize));
+
+        if (currentPage > totalPages) {
+            currentPage = totalPages;
+        }
+
+        if (totalPages <= 1) {
+            root.innerHTML = '';
+            return;
+        }
+
+        const buttons = [];
+        buttons.push(`
+            <button type="button" data-catalog-page="${Math.max(1, currentPage - 1)}" aria-label="Предыдущая страница" ${currentPage === 1 ? 'disabled class="is-disabled"' : ''}>‹</button>
+        `);
+
+        for (let pageNumber = 1; pageNumber <= totalPages; pageNumber += 1) {
+            buttons.push(`
+                <button type="button" data-catalog-page="${pageNumber}" class="${pageNumber === currentPage ? 'is-active' : ''}" aria-current="${pageNumber === currentPage ? 'page' : 'false'}">${pageNumber}</button>
+            `);
+        }
+
+        buttons.push(`
+            <button type="button" data-catalog-page="${Math.min(totalPages, currentPage + 1)}" aria-label="Следующая страница" ${currentPage === totalPages ? 'disabled class="is-disabled"' : ''}>›</button>
+        `);
+
+        root.innerHTML = buttons.join('');
+    }
+
+    function apply() {
+        const brandInputs = $$('[data-filter-brand]');
+        const selectedCategories = categoryInputs.filter(input => input.checked).map(input => input.value);
+        const selectedBrands = brandInputs.filter(input => input.checked).map(input => input.value);
+        const min = Number(minInput.value) || 0;
+        const max = Number(maxInput.value) || Infinity;
+        const onlyStock = stockInput.checked;
+        const onlyPreorder = preorderInput.checked;
+        const query = (params.get('q') || '').toLowerCase();
+
+        let list = [...products];
+
+        if (selectedCategories.length) {
+            list = list.filter(product => selectedCategories.includes(product.category));
+        }
+
+        if (selectedBrands.length) {
+            list = list.filter(product => selectedBrands.includes(product.brand));
+        }
+
+        list = list.filter(product => product.price >= min && product.price <= max);
+
+        if (onlyStock && !onlyPreorder) {
+            list = list.filter(product => product.stock > 0);
+        }
+
+        if (onlyPreorder && !onlyStock) {
+            list = list.filter(product => product.stock === 0);
+        }
+
+        if (query) {
+            list = list.filter(product => {
+                const searchable = [product.name, product.sku, product.brand].join(' ').toLowerCase();
+                return searchable.includes(query);
+            });
+        }
+
+        if (sortSelect.value === 'price-asc') {
+            list.sort((a, b) => a.price - b.price);
+        } else if (sortSelect.value === 'price-desc') {
+            list.sort((a, b) => b.price - a.price);
+        } else if (sortSelect.value === 'name') {
+            list.sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+        }
+
+        filteredProducts = list;
+        const selectedTitle = selectedCategories.length === 1
+            ? categories.find(category => category.id === selectedCategories[0])?.name
+            : null;
+        const title = selectedTitle || (query ? `Результаты поиска: «${params.get('q')}»` : 'Все товары');
+
+        $('#catalog-title').textContent = title;
+        $('#catalog-count').textContent = `Найдено товаров: ${list.length}`;
+        $('#catalog-total-label').textContent = `${products.length} демонстрационных товаров`;
+
+        const start = (currentPage - 1) * pageSize;
+        const pageProducts = list.slice(start, start + pageSize);
+        $('#catalog-grid').innerHTML = renderProductGrid(pageProducts, 'product-grid product-grid--catalog');
+        renderPagination(list.length);
+
+        const chips = [
+            ...selectedCategories.map(id => categories.find(category => category.id === id)?.name),
+            ...selectedBrands
+        ].filter(Boolean);
+
+        if (min) chips.push(`от ${money(min)}`);
+        if (Number.isFinite(max)) chips.push(`до ${money(max)}`);
+        if (onlyStock) chips.push('В наличии');
+        if (onlyPreorder) chips.push('Под заказ');
+
+        $('#active-filters').innerHTML = chips.length
+            ? chips.map(label => `<span class="active-filter-chip">${escapeHTML(label)}</span>`).join('')
+            : '';
+    }
+
+    $('#apply-filters')?.addEventListener('click', () => {
+        currentPage = 1;
+        apply();
+    });
+
+    [minInput, maxInput, stockInput, preorderInput].forEach(input => {
+        input?.addEventListener('change', () => {
+            currentPage = 1;
+            apply();
+        });
+    });
+
+    categoryInputs.forEach(input => input.addEventListener('change', () => {
+        currentPage = 1;
+        apply();
+    }));
+
+    brandRoot.addEventListener('change', () => {
+        currentPage = 1;
+        apply();
+    });
+
+    sortSelect?.addEventListener('change', () => {
+        currentPage = 1;
+        apply();
+    });
+
+    $('#catalog-pagination')?.addEventListener('click', event => {
+        const button = event.target.closest('[data-catalog-page]');
+        if (!button || button.disabled) return;
+
+        currentPage = Number(button.dataset.catalogPage);
+        apply();
+        $('#catalog-results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    $('#reset-filters')?.addEventListener('click', () => {
+        categoryInputs.forEach(input => input.checked = false);
+        $$('[data-filter-brand]').forEach(input => input.checked = false);
+        minInput.value = '';
+        maxInput.value = '';
+        stockInput.checked = false;
+        preorderInput.checked = false;
+        params.delete('q');
+        params.delete('category');
+        history.replaceState({}, '', location.pathname);
+        currentPage = 1;
+        if ($('#search-input')) $('#search-input').value = '';
+        apply();
+    });
+
     apply();
 }
+
 function vehicleResultsMarkup(vehicle, category = '', sort = 'popular') {
     let list = products.filter(p => p.fits.some(f => f.toLowerCase().includes(vehicle.brand.toLowerCase())));
     if (category)
@@ -538,7 +829,12 @@ function vehicleResultsMarkup(vehicle, category = '', sort = 'popular') {
 }
 function initVehicleForms() {
     $$('[data-vehicle-form]').forEach(form => {
-        const brand = form.elements.brand, model = form.elements.model, year = form.elements.year, modification = form.elements.modification, submit = form.querySelector('button[type="submit"]'), note = form.querySelector('[data-vehicle-note]');
+        const brand = form.elements.brand;
+        const model = form.elements.model;
+        const year = form.elements.year;
+        const modification = form.elements.modification;
+        const submit = form.querySelector('button[type="submit"]');
+        const note = form.querySelector('[data-vehicle-note]');
         const fill = (select, placeholder, values) => { select.innerHTML = `<option value="">${placeholder}</option>` + values.map(v => `<option>${escapeHTML(v)}</option>`).join(''); select.disabled = !values.length; };
         const refresh = () => { submit.disabled = !(brand.value && model.value && year.value && modification.value); };
         brand.addEventListener('change', () => { const models = Object.keys(vehicleCatalog[brand.value] || {}); fill(model, 'Выберите модель', models); fill(year, 'Сначала выберите модель', []); fill(modification, 'Сначала выберите год', []); refresh(); });
@@ -562,6 +858,10 @@ function initVehicleForms() {
                 location.href = 'vehicle.html';
             }
         });
+        if (selectedVehicle && !brand.value) {
+            brand.value = selectedVehicle.brand;
+        }
+
         if (selectedVehicle && brand.value === selectedVehicle.brand) {
             brand.dispatchEvent(new Event('change'));
             model.value = selectedVehicle.model;
@@ -577,25 +877,73 @@ function initVehicleForms() {
         saved.innerHTML = `<div class="saved-vehicle__box">${icon('car')}<span><b>Последний выбранный автомобиль</b><small>${escapeHTML(Object.values(selectedVehicle).join(' · '))}</small></span><button type="button" class="text-button" id="clear-vehicle">Сбросить</button></div>`;
     $('#clear-vehicle')?.addEventListener('click', () => { selectedVehicle = null; localStorage.removeItem(STORAGE.vehicle); $('#saved-vehicle').innerHTML = ''; showToast('Выбранный автомобиль сброшен.'); });
 }
-function initProductTabs() {
-    const p = products.find(x => x.id === (new URLSearchParams(location.search).get('id') || products[0].id)) || products[0];
+function initProductTabs(product) {
     const content = $('#detail-tab-content');
-    $$('[data-tab]').forEach(btn => btn.addEventListener('click', () => {
-        $$('[data-tab]').forEach(x => { x.classList.toggle('is-active', x === btn); x.setAttribute('aria-selected', String(x === btn)); });
-        if (btn.dataset.tab === 'description')
-            content.innerHTML = `<div class="product-description-content"><h3>Описание ${escapeHTML(p.name)}</h3><p>${escapeHTML(p.description)}</p><p>Информация о товаре приведена для демонстрации структуры карточки. Перед покупкой рекомендуется сверить артикул и применимость по каталогу производителя.</p></div>`;
-        if (btn.dataset.tab === 'specs')
-            content.innerHTML = `<div class="product-spec-table">${p.specs.map((row, i) => `<div class="product-spec-table__row ${i % 2 ? 'is-alt' : ''}"><span>${escapeHTML(row[0])}</span><b>${escapeHTML(row[1])}</b></div>`).join('')}</div>`;
-        if (btn.dataset.tab === 'compatibility')
-            content.innerHTML = `<div class="product-compatibility-content"><h3>Совместимые автомобили</h3><p>Демонстрационные данные применимости для выбранной детали.</p><ul class="check-list">${p.fits.map(f => `<li>${escapeHTML(f)}</li>`).join('')}</ul><small class="form-note">Окончательную совместимость необходимо подтвердить по VIN или официальному каталогу производителя.</small></div>`;
-    }));
-    $$('[data-gallery-thumb]').forEach(btn => btn.addEventListener('click', () => {
-        $$('[data-gallery-thumb]').forEach(x => x.classList.toggle('is-active', x === btn));
-        const main = $('.product-detail__main-photo');
-        if (main)
-            main.src = btn.dataset.galleryThumb;
-    }));
+
+    function showTab(tabName) {
+        $$('[data-tab]').forEach(button => {
+            const active = button.dataset.tab === tabName;
+            button.classList.toggle('is-active', active);
+            button.setAttribute('aria-selected', String(active));
+        });
+
+        if (tabName === 'description') {
+            content.innerHTML = `
+                <div class="product-description-content">
+                    <h3>Описание ${escapeHTML(product.name)}</h3>
+                    <p>${escapeHTML(product.description)}</p>
+                    <p>Перед покупкой рекомендуется сверить артикул и применимость по каталогу производителя.</p>
+                </div>
+            `;
+        }
+
+        if (tabName === 'specs') {
+            content.innerHTML = `
+                <div class="product-spec-table">
+                    ${product.specs.map((row, index) => `
+                        <div class="product-spec-table__row ${index % 2 ? 'is-alt' : ''}">
+                            <span>${escapeHTML(row[0])}</span>
+                            <b>${escapeHTML(row[1])}</b>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+        }
+
+        if (tabName === 'compatibility') {
+            content.innerHTML = `
+                <div class="product-compatibility-content">
+                    <h3>Совместимые автомобили</h3>
+                    <p>Демонстрационные данные применимости для выбранной детали.</p>
+                    <ul class="check-list">
+                        ${product.fits.map(item => `<li>${escapeHTML(item)}</li>`).join('')}
+                    </ul>
+                    <small class="form-note">Окончательную совместимость необходимо подтвердить по VIN или официальному каталогу производителя.</small>
+                </div>
+            `;
+        }
+    }
+
+    $$('[data-tab]').forEach(button => {
+        button.addEventListener('click', () => showTab(button.dataset.tab));
+    });
+
+    $$('#product-thumbs [data-gallery-thumb]').forEach(button => {
+        button.addEventListener('click', () => {
+            $$('#product-thumbs [data-gallery-thumb]').forEach(item => {
+                item.classList.toggle('is-active', item === button);
+            });
+
+            const mainImage = $('.product-detail__main-photo');
+            if (mainImage) {
+                mainImage.src = button.dataset.galleryThumb;
+            }
+        });
+    });
+
+    showTab('description');
 }
+
 function handleSearch(event) {
     event.preventDefault();
     const value = $('#search-input')?.value.trim();
