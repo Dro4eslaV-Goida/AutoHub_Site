@@ -1,0 +1,26 @@
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+
+# Журналы и временные файлы
+*.log
+*.tmp
+*.bak
+/logs/
+/tmp/
+
+# Локальные данные и резервные копии
+*.sqlite
+*.sqlite3
+*.db
+/backups/
+
+# Системные файлы
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Настройки редакторов
+.vscode/
+.idea/

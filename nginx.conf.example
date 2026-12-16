@@ -16,7 +16,7 @@ http {
         server_name  localhost;
 
         # Replace this path with the actual location of your project.
-        root   C:/laragon/www/AutoHub_1.4.1;
+        root   C:/Sites/AutoHub_1.6.1;
         index  index.html;
 
         location / {
